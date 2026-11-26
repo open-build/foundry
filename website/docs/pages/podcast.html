@@ -143,7 +143,7 @@
                     </div>
                     <div class="mt-6 rounded-foundry border border-coral-500/20 bg-coral-50 p-4">
                         <div class="text-xs font-bold uppercase tracking-[0.14em] text-coral-600">Latest release status</div>
-                        <p id="release-status-text" class="mt-2 text-sm leading-6 text-slatebrand">Episode 2 is streaming now via Cloudflare Stream. Episode 1 is also available on YouTube and Spotify.</p>
+                        <p id="release-status-text" class="mt-2 text-sm leading-6 text-slatebrand">Episode 3 is streaming now via Cloudflare Stream. Earlier episodes are available below.</p>
                     </div>
                 </div>
                 <div>
@@ -153,19 +153,19 @@
                     </div>
                     <article id="latest-video-card" class="foundry-page-card mt-5 overflow-hidden">
                         <div id="player-embed-wrapper" class="aspect-video bg-ink">
-                            <iframe id="latest-video-embed" class="h-full w-full" style="border: none;" src="https://iframe.videodelivery.net/eff9c2a22847104a41824c497478d146" title="FirstCityFoundry Podcast — Episode 2" loading="lazy" allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;" allowfullscreen="true"></iframe>
+                            <iframe id="latest-video-embed" class="h-full w-full" style="border: none;" src="https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/a2bc773ac1f0893193ec56df2b542140/iframe?poster=https%3A%2F%2Fcustomer-oea4zxza4u5hx1zy.cloudflarestream.com%2Fa2bc773ac1f0893193ec56df2b542140%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600" title="FirstCityFoundry Podcast — Episode 3" loading="lazy" allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;" allowfullscreen="true"></iframe>
                         </div>
                         <div class="p-5">
                             <div id="latest-release-badges" class="mb-3 flex flex-wrap gap-2 text-xs font-bold uppercase tracking-[0.14em]">
                                 <span class="rounded-full bg-orange-50 px-3 py-1 text-orange-700">Primary: Cloudflare Stream</span>
-                                <span class="rounded-full bg-slate-100 px-3 py-1 text-slatebrand">Episode 2</span>
+                                <span class="rounded-full bg-slate-100 px-3 py-1 text-slatebrand">Episode 3</span>
                             </div>
-                            <h4 id="latest-release-title" class="font-display text-xl font-bold text-ink">FirstCityFoundry Podcast — Episode 2</h4>
-                            <p id="latest-release-meta" class="mt-2 text-sm font-semibold text-coral-600">Most recent episode — published September 1, 2026</p>
-                            <p id="latest-release-description" class="mt-2 text-sm leading-6 text-slatebrand">Episode 2 of the FirstCityFoundry Podcast: In-depth conversations with founders, operators, and builders about visibility, margin, and independence, streamed in high definition via Cloudflare Stream.</p>
+                            <h4 id="latest-release-title" class="font-display text-xl font-bold text-ink">FirstCityFoundry Podcast — Episode 3</h4>
+                            <p id="latest-release-meta" class="mt-2 text-sm font-semibold text-coral-600">Most recent episode — published November 26, 2026</p>
+                            <p id="latest-release-description" class="mt-2 text-sm leading-6 text-slatebrand">Episode 3 of the FirstCityFoundry Podcast is now streaming via Cloudflare Stream.</p>
                             <div id="latest-release-links" class="mt-4 flex flex-wrap gap-3">
-                                <a id="latest-primary-link" href="https://iframe.videodelivery.net/eff9c2a22847104a41824c497478d146" target="_blank" rel="noopener noreferrer" class="btn-primary text-sm">Watch Stream</a>
-                                <a id="latest-secondary-link" href="https://open.spotify.com/episode/69xZoXUbdAfyR29S9oKkul" target="_blank" rel="noopener noreferrer" class="btn-ghost text-sm">Listen on Spotify</a>
+                                <a id="latest-primary-link" href="https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/a2bc773ac1f0893193ec56df2b542140/iframe?poster=https%3A%2F%2Fcustomer-oea4zxza4u5hx1zy.cloudflarestream.com%2Fa2bc773ac1f0893193ec56df2b542140%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600" target="_blank" rel="noopener noreferrer" class="btn-primary text-sm">Watch Stream</a>
+                                <a id="latest-secondary-link" href="https://open.spotify.com/episode/69xZoXUbdAfyR29S9oKkul" target="_blank" rel="noopener noreferrer" class="btn-ghost text-sm" style="display: none;">Listen on Spotify</a>
                             </div>
                             <div class="mt-5 pt-4 border-t border-ink/10">
                                 <div class="text-xs font-bold uppercase tracking-[0.14em] text-slatebrand mb-2.5 flex items-center gap-1.5">
@@ -181,7 +181,7 @@
                         <div id="episode-loading" class="foundry-page-card p-6 text-slatebrand">Loading episodes...</div>
                         <div id="episode-fallback" class="foundry-page-card hidden p-6">
                             <h4 class="font-display text-xl font-bold text-ink">Latest release available now</h4>
-                            <p class="mt-2 text-sm leading-6 text-slatebrand">The latest episode is streaming now on Cloudflare Stream. Episode 1 is also available on YouTube and Spotify.</p>
+                            <p class="mt-2 text-sm leading-6 text-slatebrand">Episode 3 is streaming now on Cloudflare Stream. Earlier episodes are also available below.</p>
                         </div>
                     </div>
                     <div class="mt-8 flex flex-wrap gap-3">
@@ -216,6 +216,8 @@
 
   var RSS_URL = '/producer/ledger/shows/foundry/feed.xml';
   var YOUTUBE_FEED_URL = 'https://www.youtube.com/feeds/videos.xml?channel_id=UCRqoM2Q1_6FwEVC-oac63UA';
+  var CLOUDFLARE_EP3_ID = 'a2bc773ac1f0893193ec56df2b542140';
+  var CLOUDFLARE_EP3_EMBED_URL = 'https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/a2bc773ac1f0893193ec56df2b542140/iframe?poster=https%3A%2F%2Fcustomer-oea4zxza4u5hx1zy.cloudflarestream.com%2Fa2bc773ac1f0893193ec56df2b542140%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600';
   var CLOUDFLARE_EP2_ID = 'eff9c2a22847104a41824c497478d146';
   var YOUTUBE_DEFAULT_ID = '7nfI9XCQgUw';
   var SPOTIFY_EPISODE_URL = 'https://open.spotify.com/episode/69xZoXUbdAfyR29S9oKkul';
@@ -230,6 +232,18 @@
   var COPY_ICON = '<svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>';
 
   var MANUAL_RELEASES = [
+    {
+      epNum: '3',
+      title: 'FirstCityFoundry Podcast — Episode 3',
+      pubDate: 'November 26, 2026',
+      description: 'Episode 3 of the FirstCityFoundry Podcast is now streaming via Cloudflare Stream.',
+      cloudflareId: CLOUDFLARE_EP3_ID,
+      embedUrl: CLOUDFLARE_EP3_EMBED_URL,
+      watchUrl: CLOUDFLARE_EP3_EMBED_URL,
+      thumbImg: 'https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/a2bc773ac1f0893193ec56df2b542140/thumbnails/thumbnail.jpg?time=&height=600',
+      platformLabel: 'Cloudflare Stream',
+      isPrimaryStream: true
+    },
     {
       epNum: '2',
       title: 'FirstCityFoundry Podcast — Episode 2',
@@ -417,7 +431,7 @@
 
     var isCloudflare = !!episode.cloudflareId;
     var embedSrc = isCloudflare
-      ? ('https://iframe.videodelivery.net/' + encodeURIComponent(episode.cloudflareId))
+      ? (episode.embedUrl || ('https://iframe.videodelivery.net/' + encodeURIComponent(episode.cloudflareId)))
       : (episode.embedUrl || (episode.youtubeId ? ('https://www.youtube.com/embed/' + encodeURIComponent(episode.youtubeId)) : ''));
 
     if (embed && embedSrc) {
