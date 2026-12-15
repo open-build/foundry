@@ -12,7 +12,7 @@
       "actions": [
         {
           "type": "shell",
-          "command": "cd /Users/greglind/Projects/foundry && python3 ai-tools/reporting/generate_report.py"
+          "command": "cd /Users/greglind/Projects/Buildly/foundry && python3 ai-tools/reporting/generate_report.py"
         }
       ],
       "tags": ["reporting", "analytics"]
@@ -28,7 +28,7 @@
       "actions": [
         {
           "type": "shell",
-          "command": "cd /Users/greglind/Projects/foundry && python3 ai-tools/reporting/weekly_summary.py"
+          "command": "cd /Users/greglind/Projects/Buildly/foundry && python3 ai-tools/reporting/weekly_summary.py"
         }
       ],
       "tags": ["reporting", "weekly"]
@@ -44,7 +44,7 @@
       "actions": [
         {
           "type": "shell",
-          "command": "cd /Users/greglind/Projects/foundry && python3 ai-tools/automation/task_runner.py scripts/analytics_reporter.py"
+          "command": "cd /Users/greglind/Projects/Buildly/foundry && python3 ai-tools/automation/task_runner.py scripts/analytics_reporter.py"
         }
       ],
       "tags": ["outreach", "status"]
@@ -60,7 +60,7 @@
       "actions": [
         {
           "type": "shell",
-          "command": "cd /Users/greglind/Projects/foundry/ForgeWeb && ./ops/startup.sh start"
+          "command": "cd /Users/greglind/Projects/Buildly/foundry/ForgeWeb && ./ops/startup.sh start"
         }
       ],
       "tags": ["forgeweb", "admin"]

@@ -49,7 +49,7 @@
 ### **Step 4: Update Your Website Form**
 
 1. **Edit form.js**
-   - Open `/Users/greglind/Projects/open-build/foundry/assets/js/form.js`
+   - Open `/Users/greglind/Projects/Buildly/open-build/foundry/assets/js/form.js`
    - Find line ~7: `GOOGLE_SCRIPT_URL: 'https://script.google.com/macros/s/YOUR_GOOGLE_SCRIPT_ID/exec'`
    - Replace `YOUR_GOOGLE_SCRIPT_ID` with your actual deployment URL
 

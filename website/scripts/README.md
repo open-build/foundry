@@ -32,7 +32,7 @@ This folder contains all automation scripts and utilities for the Buildly Labs F
 ### Running Outreach Campaign
 ```bash
 # From the root directory
-cd /Users/greglind/Projects/open-build/foundry
+cd /Users/greglind/Projects/Buildly/open-build/foundry
 
 # Discover new contacts
 python3 scripts/startup_outreach.py --mode discover
@@ -180,7 +180,7 @@ outreach_data/
 ### Debug Mode
 ```bash
 # Enable verbose logging
-export PYTHONPATH=/Users/greglind/Projects/open-build/foundry
+export PYTHONPATH=/Users/greglind/Projects/Buildly/open-build/foundry
 python3 scripts/startup_outreach.py --mode discover --dry-run
 ```
 
