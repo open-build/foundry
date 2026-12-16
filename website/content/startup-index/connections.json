@@ -1,0 +1,369 @@
+{
+ "orgs": {
+  "Portland Incubator Experiment (PIE)": {
+   "kind": "investor",
+   "city": "Portland"
+  },
+  "Tektronix": {
+   "kind": "origin"
+  },
+  "Intel": {
+   "kind": "origin"
+  },
+  "Jive": {
+   "kind": "origin"
+  },
+  "New Relic": {
+   "kind": "origin"
+  },
+  "Nike": {
+   "kind": "origin"
+  },
+  "Webtrends": {
+   "kind": "origin"
+  },
+  "Oregon State University": {
+   "kind": "origin"
+  },
+  "University of Oregon": {
+   "kind": "origin"
+  },
+  "OHSU": {
+   "kind": "origin"
+  },
+  "Portland State University": {
+   "kind": "origin"
+  }
+ },
+ "links": [
+  {
+   "company": "Mentor Graphics",
+   "org": "Tektronix",
+   "type": "founded-by-alumni",
+   "evidence": "https://en.wikipedia.org/wiki/Mentor_Graphics",
+   "founded": 1981
+  },
+  {
+   "company": "Floating Point Systems",
+   "org": "Tektronix",
+   "type": "spinout",
+   "evidence": "https://en.wikipedia.org/wiki/Silicon_Forest",
+   "founded": 1970
+  },
+  {
+   "company": "Planar Systems",
+   "org": "Tektronix",
+   "type": "spinout",
+   "evidence": "https://en.wikipedia.org/wiki/Planar_Systems",
+   "founded": 1983
+  },
+  {
+   "company": "InFocus",
+   "org": "Tektronix",
+   "type": "founded-by-alumni",
+   "evidence": "https://en.wikipedia.org/wiki/InFocus",
+   "founded": 1986
+  },
+  {
+   "company": "Cascade Microtech",
+   "org": "Tektronix",
+   "type": "spinout",
+   "evidence": "https://en.wikipedia.org/wiki/Cascade_Microtech",
+   "founded": 1983
+  },
+  {
+   "company": "TriQuint Semiconductor",
+   "org": "Tektronix",
+   "type": "spinout",
+   "evidence": "https://en.wikipedia.org/wiki/TriQuint_Semiconductor",
+   "founded": 1985
+  },
+  {
+   "company": "Merix",
+   "org": "Tektronix",
+   "type": "spinout",
+   "evidence": "https://en.wikipedia.org/wiki/Merix",
+   "founded": 1994
+  },
+  {
+   "company": "Grass Valley Group",
+   "org": "Tektronix",
+   "type": "spinout",
+   "evidence": "https://en.wikipedia.org/wiki/Tektronix"
+  },
+  {
+   "company": "Sequent Computer Systems",
+   "org": "Intel",
+   "type": "founded-by-alumni",
+   "evidence": "https://en.wikipedia.org/wiki/Sequent_Computer_Systems",
+   "founded": 1983
+  },
+  {
+   "company": "AheadComputing",
+   "org": "Intel",
+   "type": "founded-by-alumni",
+   "evidence": "https://siliconflorist.com/2024/08/30/people-always-ask-me-about-startups-that-have-spun-out-of-intel-found-one/",
+   "founded": 2024
+  },
+  {
+   "company": "Eclypsium",
+   "org": "Intel",
+   "type": "founded-by-alumni",
+   "evidence": "https://eclypsium.com/company/",
+   "founded": 2017
+  },
+  {
+   "company": "Athletepath",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "Cloudability",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "DailyPath",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "MoPix",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "Revisu",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "spotsi",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "Stayhound",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "VendScreen",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "AppThwack",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "Lytics",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "Plexus Engine",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "Vadio",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://en.wikipedia.org/wiki/Portland_Incubator_Experiment"
+  },
+  {
+   "company": "Reflect",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "evidence": "https://siliconflorist.com/2018/06/07/portland-startup-reflect-acquired-by-portland-mainstay-puppet/"
+  },
+  {
+   "company": "Koan",
+   "org": "Jive",
+   "type": "founded-by-alumni",
+   "evidence": "https://siliconflorist.com/2018/03/20/as-one-jive-chapter-closes-a-post-jive-chapter-begins-matt-tuckers-new-startup-koan-comes-out-of-stealth/",
+   "founded": 2016
+  },
+  {
+   "company": "RipFog",
+   "org": "Jive",
+   "type": "founded-by-alumni",
+   "evidence": "https://prnewswire.com/news-releases/cloudability-acquires-fellow-portland-startup-ripfog-300120333.html"
+  },
+  {
+   "company": "Stackery",
+   "org": "New Relic",
+   "type": "founded-by-alumni",
+   "evidence": "https://techcrunch.com/2018/04/03/stackery-lands-5-5-million-for-serverless-platform/amp/",
+   "founded": 2016
+  },
+  {
+   "company": "WILDFANG",
+   "org": "Nike",
+   "type": "founded-by-alumni",
+   "evidence": "https://en.wikipedia.org/wiki/Wildfang"
+  },
+  {
+   "company": "Omorpho",
+   "org": "Nike",
+   "type": "founded-by-alumni",
+   "evidence": "https://insider.fitt.co/sportswear-maker-omorpho-launches-with-5m-in-seed-funding/",
+   "founded": 2021
+  },
+  {
+   "company": "Webtrends Optimize",
+   "org": "Webtrends",
+   "type": "spinout",
+   "evidence": "https://en.wikipedia.org/wiki/Webtrends",
+   "founded": 2018
+  },
+  {
+   "company": "Agility Robotics",
+   "org": "Oregon State University",
+   "type": "spinout",
+   "evidence": "https://en.wikipedia.org/wiki/Agility_Robotics",
+   "founded": 2015
+  },
+  {
+   "company": "Inpria",
+   "org": "Oregon State University",
+   "type": "spinout",
+   "evidence": "https://corvallisadvocate.com/osu-already-morphs-discoveries-into-companies-now-theyre-accelerating-that-ambition/",
+   "founded": 2007
+  },
+  {
+   "company": "Amorphyx",
+   "org": "Oregon State University",
+   "type": "spinout",
+   "evidence": "https://corvallisadvocate.com/osu-already-morphs-discoveries-into-companies-now-theyre-accelerating-that-ambition/",
+   "founded": 2012
+  },
+  {
+   "company": "nexTC",
+   "org": "Oregon State University",
+   "type": "spinout",
+   "evidence": "https://corvallisadvocate.com/osu-already-morphs-discoveries-into-companies-now-theyre-accelerating-that-ambition/",
+   "founded": 2018
+  },
+  {
+   "company": "Phosio Corporation",
+   "org": "Oregon State University",
+   "type": "spinout",
+   "evidence": "https://siliconflorist.com/2026/08/05/osu-celebrates-semiconductor-spinouts/"
+  },
+  {
+   "company": "Valliscor",
+   "org": "Oregon State University",
+   "type": "spinout",
+   "evidence": "https://siliconflorist.com/2026/08/05/osu-celebrates-semiconductor-spinouts/",
+   "founded": 2012
+  },
+  {
+   "company": "NuScale Power",
+   "org": "Oregon State University",
+   "type": "spinout",
+   "evidence": "https://en.wikipedia.org/wiki/NuScale_Power",
+   "founded": 2007
+  },
+  {
+   "company": "Outset Medical",
+   "org": "Oregon State University",
+   "type": "spinout",
+   "evidence": "https://news.oregonstate.edu/news/medical-technology-company-raises-nearly-278-million-first-osu-spinout-go-public",
+   "founded": 2003
+  },
+  {
+   "company": "Penderia Technologies",
+   "org": "University of Oregon",
+   "type": "spinout",
+   "evidence": "https://partnerships.uoregon.edu/uo-startup-portfolio",
+   "founded": 2020
+  },
+  {
+   "company": "Ksana Health",
+   "org": "University of Oregon",
+   "type": "spinout",
+   "evidence": "https://partnerships.uoregon.edu/uo-startup-portfolio",
+   "founded": 2019
+  },
+  {
+   "company": "KeyBiome",
+   "org": "University of Oregon",
+   "type": "spinout",
+   "evidence": "https://partnerships.uoregon.edu/uo-startup-portfolio",
+   "founded": 2021
+  },
+  {
+   "company": "MitoSciences",
+   "org": "University of Oregon",
+   "type": "spinout",
+   "evidence": "https://partnerships.uoregon.edu/uo-startup-portfolio",
+   "founded": 2004
+  },
+  {
+   "company": "Aronora",
+   "org": "OHSU",
+   "type": "spinout",
+   "evidence": "https://ohsu.edu/innovates/ohsu-startup-companies-0"
+  },
+  {
+   "company": "NeuraMedica",
+   "org": "OHSU",
+   "type": "spinout",
+   "evidence": "https://ohsu.edu/innovates/ohsu-startup-companies-0"
+  },
+  {
+   "company": "SurgiVance",
+   "org": "OHSU",
+   "type": "spinout",
+   "evidence": "https://ohsu.edu/innovates/ohsu-startup-companies-0"
+  },
+  {
+   "company": "Trace Biosciences",
+   "org": "OHSU",
+   "type": "spinout",
+   "evidence": "https://ohsu.edu/innovates/ohsu-startup-companies-0"
+  },
+  {
+   "company": "Stark Street Materials",
+   "org": "Portland State University",
+   "type": "spinout",
+   "evidence": "https://www.pdx.edu/research/university-venture-development-fund-awards",
+   "founded": 2018
+  },
+  {
+   "company": "CacheWave",
+   "org": "Portland State University",
+   "type": "spinout",
+   "evidence": "https://www.pdx.edu/research/university-venture-development-fund-awards",
+   "founded": 2026
+  },
+  {
+   "company": "FluxMagic",
+   "org": "Portland State University",
+   "type": "spinout",
+   "evidence": "https://www.pdx.edu/research/university-venture-development-fund-awards",
+   "founded": 2020
+  },
+  {
+   "company": "Titania Purification",
+   "org": "Portland State University",
+   "type": "spinout",
+   "evidence": "https://www.pdx.edu/research/university-venture-development-fund-awards",
+   "founded": 2019
+  }
+ ]
+}

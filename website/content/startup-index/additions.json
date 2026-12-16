@@ -1,0 +1,437 @@
+[
+  {
+    "name": "Aluna Learning",
+    "url": "https://kindertek.com/aluna-learning/",
+    "city": "Eugene",
+    "region": "willamette-valley",
+    "category": "Education & community",
+    "description": "University of Oregon spinout building digital math tools for early learners and consulting on evidence of impact.",
+    "evidence": "https://partnerships.uoregon.edu/uo-startup-portfolio",
+    "founded": 2022,
+    "state": "OR"
+  },
+  {
+    "name": "Amorphyx",
+    "url": "https://www.amorphyx.com",
+    "city": "Corvallis",
+    "region": "willamette-valley",
+    "category": "Hardware & semiconductors",
+    "description": "Oregon State spinout developing amorphous-metal thin-film electronic devices and circuits.",
+    "evidence": "https://siliconflorist.com/2026/08/05/osu-celebrates-semiconductor-spinouts/",
+    "founded": 2012,
+    "state": "OR"
+  },
+  {
+    "name": "Aquagga",
+    "url": "https://aquagga.com",
+    "city": "Tacoma",
+    "state": "WA",
+    "region": "washington",
+    "category": "Climate & energy",
+    "description": "Sells equipment that destroys PFAS forever chemicals in wastewater, leachate and firefighting foam.",
+    "evidence": "https://fundediq.co/funded-startups-tacoma/"
+  },
+  {
+    "name": "Aventide",
+    "url": "https://aventide.ai",
+    "city": "White Salmon",
+    "state": "WA",
+    "region": "sw-washington",
+    "category": "AI & software",
+    "description": "Builds AI client-management software for consultants and coaches, covering proposals, invoices and follow-ups.",
+    "evidence": "https://www.geekwire.com/?p=969329"
+  },
+  {
+    "name": "BuyWander",
+    "url": "https://buywander.com",
+    "city": "Spokane",
+    "state": "WA",
+    "region": "washington",
+    "category": "Other",
+    "description": "Runs local daily auctions of retail return truckloads and is expanding to the Seattle area.",
+    "evidence": "https://www.geekwire.com/2025/retail-returns-business-buywander-raises-2m-and-plans-warehouse-near-seattle/"
+  },
+  {
+    "name": "CarbonBright",
+    "url": "https://carbonbright.co/",
+    "city": "Bend",
+    "state": "OR",
+    "region": "central-oregon",
+    "category": "Climate & energy",
+    "description": "Uses AI to automate product sustainability assessments so brands can track emissions and meet regulations.",
+    "evidence": "https://www.edcoinfo.com/blog/bend-venture-conference-announces-2025-growth-stage-semifinalists"
+  },
+  {
+    "name": "Continuous Composites",
+    "url": "https://continuouscomposites.com",
+    "city": "Coeur d'Alene",
+    "state": "ID",
+    "region": "idaho",
+    "category": "Hardware & semiconductors",
+    "description": "Makes composite parts using continuous-fiber 3D printing for aerospace and defense.",
+    "evidence": "https://spokesman.com/stories/2021/feb/19/inland-northwest-startups-honored-at-ignite-northw"
+  },
+  {
+    "name": "Cura",
+    "url": "https://www.curahalo.com/",
+    "city": "Eugene",
+    "state": "OR",
+    "region": "willamette-valley",
+    "category": "Other",
+    "description": "Develops the Halo Button, a wall-mounted device that connects a home directly to 911 with one press.",
+    "evidence": "https://www.edcoinfo.com/blog/bend-venture-conference-announces-2026-growth-stage-semifinalists"
+  },
+  {
+    "name": "Fire Science Solutions",
+    "url": "https://firesciencesolutions.com/",
+    "city": "Bend",
+    "state": "OR",
+    "region": "central-oregon",
+    "category": "Climate & energy",
+    "description": "Patented wildfire defense system that deploys pre-assembled fire hose sections to form suppression barriers.",
+    "evidence": "https://cascadebusnews.com/?p=102992"
+  },
+  {
+    "name": "Functional Botanicals",
+    "url": "https://www.functionalbotanicals.com",
+    "city": "Ashland",
+    "region": "southern-oregon",
+    "category": "Consumer products",
+    "description": "Sells compressed bamboo dry wipes that expand with water, infused with essential oils.",
+    "evidence": "https://rv-times.com/?p=194996",
+    "founded": 2020,
+    "state": "OR"
+  },
+  {
+    "name": "Gear Mapper",
+    "url": "https://gearmapper.com",
+    "city": "Richland",
+    "state": "WA",
+    "region": "washington",
+    "category": "Other",
+    "description": "Provides GPS and Bluetooth tracking of equipment and fleets for farm and construction businesses.",
+    "evidence": "https://www.tricitiesbusinessnews.com/articles/gear-mapper",
+    "founded": 2023
+  },
+  {
+    "name": "GetWhys",
+    "url": "https://getwhys.com",
+    "city": "Boise",
+    "state": "ID",
+    "region": "idaho",
+    "category": "AI & software",
+    "description": "Maintains a library of B2B software buyer interviews and uses AI to deliver customer insights.",
+    "evidence": "https://news.crunchbase.com/venture/customer-intelligence-ai-getwhys-raises-more-seed-boutros/"
+  },
+  {
+    "name": "GiddyUp Glove",
+    "url": "https://www.giddyupglove.com/",
+    "city": "Bend",
+    "state": "OR",
+    "region": "central-oregon",
+    "category": "Consumer products",
+    "description": "Makes a mitten designed so people can hold a drink and socialize outdoors in cold weather.",
+    "evidence": "https://bendmagazine.com/giddyup-glove-sherrise-erlandson-bend/"
+  },
+  {
+    "name": "gnuhr",
+    "url": "https://gnuhr.com",
+    "city": "Portland",
+    "region": "portland-metro",
+    "category": "Consumer products",
+    "description": "Portland brand making technical clothing and gear for ultralight backpacking, launched in 2023.",
+    "evidence": "https://www.wweek.com/culture/2026/11/28/gnuhr-is-a-pioneer-in-ultralight-backpacking-gear-and-fashion/",
+    "founded": 2023,
+    "state": "OR"
+  },
+  {
+    "name": "Gravwell",
+    "url": "https://gravwell.io",
+    "city": "Coeur d'Alene",
+    "state": "ID",
+    "region": "idaho",
+    "category": "AI & software",
+    "description": "Provides a security data platform for collecting and analyzing large volumes of log data.",
+    "evidence": "https://www.spokesman.com/stories/2021/oct/06/coeur-dalene-based-gravwell-raises-3-million-in-se",
+    "founded": 2017
+  },
+  {
+    "name": "InPipe Energy",
+    "url": "https://inpipeenergy.com",
+    "city": "Portland",
+    "region": "portland-metro",
+    "category": "Climate & energy",
+    "description": "Makes in-pipe micro-hydro systems that turn excess water pipeline pressure into electricity.",
+    "evidence": "https://www.wateronline.com/doc/inpipe-energy-and-bluepath-finance-announce-strategic-collaboration-to-accelerate-water-and-industrial-energy-resilience-nationwide-0001",
+    "founded": 2016,
+    "state": "OR"
+  },
+  {
+    "name": "Jack",
+    "url": "https://www.withjack.com",
+    "city": "Portland",
+    "state": "OR",
+    "region": "portland-metro",
+    "category": "Consumer products",
+    "description": "Home maintenance and repair membership that tracks a house and coordinates licensed repair pros.",
+    "evidence": "https://www.withjack.com/"
+  },
+  {
+    "name": "Kansept1",
+    "url": "https://kansept1.com",
+    "city": "Portland",
+    "region": "portland-metro",
+    "category": "Consumer products",
+    "description": "Portland cycling apparel brand founded by a former Nike designer.",
+    "evidence": "https://bikeportland.org/2022/06/07/new-cycling-apparel-brand-launches-in-portland-355501",
+    "founded": 2022,
+    "state": "OR"
+  },
+  {
+    "name": "Ksana Health",
+    "url": "https://ksanahealth.com/",
+    "city": "Eugene",
+    "state": "OR",
+    "region": "willamette-valley",
+    "category": "Health & bio",
+    "description": "Digital mental health company using smartphone sensing, with tools derived from University of Oregon research.",
+    "evidence": "https://seed.nih.gov/portfolio/nih-portfolio-company-showcase/ksana-health",
+    "founded": 2019
+  },
+  {
+    "name": "Lite Devices",
+    "url": "https://litedevices.com",
+    "city": "Portland",
+    "region": "portland-metro",
+    "category": "Hardware & semiconductors",
+    "description": "Portland State spinout making autonomous sensor networks for early wildfire detection.",
+    "evidence": "https://www.pdx.edu/research/news/lite-devices",
+    "state": "OR"
+  },
+  {
+    "name": "LiveGrow Bio",
+    "url": "https://www.livegrowbio.com",
+    "city": "Richland",
+    "state": "WA",
+    "region": "washington",
+    "category": "Other",
+    "description": "Helps companies develop and manufacture agricultural microbes as alternatives to chemical fertilizers.",
+    "evidence": "https://www.tricitiesbusinessnews.com/articles/livegrow-bio",
+    "founded": 2013
+  },
+  {
+    "name": "Medcurity",
+    "url": "https://medcurity.com",
+    "city": "Spokane",
+    "state": "WA",
+    "region": "washington",
+    "category": "AI & software",
+    "description": "Offers HIPAA security risk analysis and compliance software for healthcare organizations.",
+    "evidence": "https://www.spokesman.com/stories/2020/jul/13/medcurity-raises-500000-in-seed-funding-led-by-sea"
+  },
+  {
+    "name": "NeuraMedica",
+    "url": "https://www.neuramedica.com",
+    "city": "Portland",
+    "region": "portland-metro",
+    "category": "Health & bio",
+    "description": "OHSU startup developing DuraFuse, a bioabsorbable clip for closing spinal dural tears.",
+    "evidence": "https://www.ohsu.edu/sites/default/files/2021-03/Portland%20area%20medical%20device%20startup%20NeuraMedica%20raises%20%241M%20funding%20round%20-%20Portland%20Business%20Journal.pdf",
+    "state": "OR"
+  },
+  {
+    "name": "Nirova",
+    "url": "https://nirova.com",
+    "city": "Boise",
+    "state": "ID",
+    "region": "idaho",
+    "category": "Climate & energy",
+    "description": "Provides real-time monitoring and optimization of anaerobic digesters; relaunched from Valkyrie Analytics in 2026.",
+    "evidence": "https://www.prnewswire.com/news-releases/valkyrie-analytics-re-launches-as-nirova-llc-to-advance-optimization-of-anaerobic-digesters-302737256.html"
+  },
+  {
+    "name": "NocTel",
+    "url": "https://noctel.com",
+    "city": "Washougal",
+    "state": "WA",
+    "region": "sw-washington",
+    "category": "Other",
+    "description": "Provides phone, intercom and emergency-response systems and fiber internet to Clark and Skamania counties.",
+    "evidence": "https://columbian.com/news/2022/jun/21/tech-startups-thrive-in-clark-county/",
+    "founded": 2018
+  },
+  {
+    "name": "Oath Surgical",
+    "url": "https://oathsurgical.com",
+    "city": "Portland",
+    "region": "portland-metro",
+    "category": "Health & bio",
+    "description": "Operates outpatient surgery centers in the Portland area and builds OathOS, a software platform for surgery.",
+    "evidence": "https://www.geekwire.com/2025/surgical-care-center-startup-oath-surgical-comes-out-of-stealth-with-10m/",
+    "state": "OR"
+  },
+  {
+    "name": "Pest Share",
+    "url": "https://pestshare.com",
+    "city": "Boise",
+    "state": "ID",
+    "region": "idaho",
+    "category": "AI & software",
+    "description": "Runs an automated pest control platform that routes property manager requests to local providers.",
+    "evidence": "https://idahobusinessreview.com/?p=544106"
+  },
+  {
+    "name": "Pitch Aeronautics",
+    "url": "https://pitchaero.com",
+    "city": "Boise",
+    "state": "ID",
+    "region": "idaho",
+    "category": "Hardware & semiconductors",
+    "description": "Builds drones that install sensors and bird diverters on power lines.",
+    "evidence": "https://commerce.idaho.gov/blog/igem-succes-story-pitch-aeronautics/",
+    "founded": 2016
+  },
+  {
+    "name": "Regulate",
+    "url": "https://regulatecpg.com",
+    "city": "Portland",
+    "state": "OR",
+    "region": "portland-metro",
+    "category": "AI & software",
+    "description": "AI platform for consumer packaged goods brands covering compliance and product lifecycle management.",
+    "evidence": "https://regulatecpg.com"
+  },
+  {
+    "name": "Resect AI",
+    "url": "https://resect.ai",
+    "city": "Washougal",
+    "state": "WA",
+    "region": "sw-washington",
+    "category": "AI & software",
+    "description": "Develops software that detects and corrects large language model hallucinations as responses are generated.",
+    "evidence": "https://www.geekwire.com/tag/resect-ai/"
+  },
+  {
+    "name": "Skip Technology",
+    "url": "https://skiptech.energy",
+    "city": "Portland",
+    "region": "portland-metro",
+    "category": "Climate & energy",
+    "description": "Develops hydrogen-bromine flow batteries for long-duration grid energy storage; began in an Oregon State University lab.",
+    "evidence": "https://blog.energytrust.org/portland-startups-new-lighting-allows-founders-to-focus-on-battery-storage-breakthroughs/",
+    "state": "OR"
+  },
+  {
+    "name": "Spiral Wax",
+    "url": "https://spiralwaxco.com/",
+    "city": "Bend",
+    "state": "OR",
+    "region": "central-oregon",
+    "category": "Consumer products",
+    "description": "Makes all-natural, PFAS-free snowboard wax by hand in Bend.",
+    "evidence": "https://bendmagazine.com/inside-the-bend-outdoor-worx-accelerator/"
+  },
+  {
+    "name": "Square Baby",
+    "url": "https://squarebaby.com/",
+    "city": "Bend",
+    "state": "OR",
+    "region": "central-oregon",
+    "category": "Food & beverage",
+    "description": "Organic baby and toddler meals designed by dietitians, including allergen introduction and vegan options.",
+    "evidence": "https://siliconflorist.com/2024/09/09/bend-venture-conference-2024-growth-stage-finalists/"
+  },
+  {
+    "name": "Stark Street Materials",
+    "url": "https://www.starkstreetmaterials.com",
+    "city": "Portland",
+    "region": "portland-metro",
+    "category": "Health & bio",
+    "description": "Makes lead-free, bismuth-based radiation shielding material for medical use; Portland State Business Accelerator company.",
+    "evidence": "https://www.pdx.edu/chemistry/news/stark-street-materials-better-radiation-shielding-materials",
+    "state": "OR"
+  },
+  {
+    "name": "Switchboard Health",
+    "url": "https://switchboardhealth.com",
+    "city": "Boise",
+    "state": "ID",
+    "region": "idaho",
+    "category": "Health & bio",
+    "description": "Operates a specialty care navigation platform for health plans and value-based care providers.",
+    "evidence": "https://www.finsmes.com/2024/05/switchboard-health-raises-6-5m-in-seed-funding.html",
+    "founded": 2023
+  },
+  {
+    "name": "Thaiwala",
+    "url": "https://thaiwala.com",
+    "city": "Portland",
+    "state": "OR",
+    "region": "portland-metro",
+    "category": "Food & beverage",
+    "description": "Natural Thai tea beverage served warm or iced.",
+    "evidence": "https://thaiwala.com"
+  },
+  {
+    "name": "TheraFluor",
+    "url": "https://therafluor.com",
+    "city": "Portland",
+    "region": "portland-metro",
+    "category": "Health & bio",
+    "description": "Develops fluorescence-guided surgery tools, including a tumor-activated nanoparticle, camera and software.",
+    "evidence": "https://therafluor.com/",
+    "state": "OR"
+  },
+  {
+    "name": "Tidal Vision",
+    "url": "https://tidalvision.com",
+    "city": "Bellingham",
+    "state": "WA",
+    "region": "washington",
+    "category": "Other",
+    "description": "Manufactures chitosan, a biodegradable material, at commercial scale in the US.",
+    "evidence": "https://fundediq.co/funded-startups-bellingham/"
+  },
+  {
+    "name": "Toast Wear",
+    "url": "https://www.toastwear.com/",
+    "city": "Bend",
+    "state": "OR",
+    "region": "central-oregon",
+    "category": "Consumer products",
+    "description": "Makes a personal thermostat that adds heat to existing jackets; won the 2025 Bend Venture Conference early-stage award.",
+    "evidence": "https://edcoinfo.com/blog/edco-announces-winners-of-the-2025-bend-venture-conference"
+  },
+  {
+    "name": "Treasury4",
+    "url": "https://www.treasury4.com",
+    "city": "Spokane",
+    "state": "WA",
+    "region": "washington",
+    "category": "Fintech",
+    "description": "Provides data analytics software for corporate finance and treasury teams.",
+    "evidence": "https://www.spokanejournal.com/local-news/treasury4-secures-more-than-35m-in-seed-funding/"
+  },
+  {
+    "name": "Valliscor",
+    "url": "https://www.valliscor.com",
+    "city": "Corvallis",
+    "region": "willamette-valley",
+    "category": "Hardware & semiconductors",
+    "description": "Fluorine-focused chemical manufacturer serving pharmaceutical and semiconductor customers; Oregon CHIPS recipient.",
+    "evidence": "https://www.valliscor.com/",
+    "founded": 2012,
+    "state": "OR"
+  },
+  {
+    "name": "VivoTex",
+    "url": "https://vivotex.com",
+    "city": "Eugene",
+    "region": "willamette-valley",
+    "category": "Health & bio",
+    "description": "University of Oregon spinout producing melt-electrowritten 3D scaffolds for tissue models and research.",
+    "evidence": "https://research.uoregon.edu/news/uo-biomed-startup-vivotex-could-revolutionize-3d-tissue-engineering",
+    "founded": 2024,
+    "state": "OR"
+  }
+]

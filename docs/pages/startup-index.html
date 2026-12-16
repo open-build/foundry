@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="path-depth" content="1">
+    <title>Regional Startup Directory - First City Foundry</title>
+    <meta name="description" content="A searchable directory of startups from Portland, Oregon, Southwest Washington, and the wider Northwest: active, exited, and closed.">
+    <link rel="canonical" href="https://www.firstcityfoundry.com/pages/startup-index.html">
+    <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+    <script>
+        (function() {
+            var savedTheme = localStorage.getItem('foundry-theme');
+            document.documentElement.setAttribute('data-theme', savedTheme || 'light');
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        coral: { 50: '#FFF1F3', 100: '#FFE2E6', 500: '#FF5A6B', 600: '#EE4053', 700: '#D72F44' },
+                        ink: '#0F1B2A',
+                        charcoal: '#1F2937',
+                        slatebrand: '#475569',
+                        warm: '#F1EFEA',
+                        softwhite: '#FFFFFF'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Clash Grotesk', 'Space Grotesk', 'Inter', 'system-ui', 'sans-serif']
+                    },
+                    borderRadius: { foundry: '8px' }
+                }
+            }
+        }
+    </script>
+    <script src="../assets/js/site.js" defer></script>
+    <link rel="stylesheet" href="../assets/css/startup-index.css">
+    <script src="../assets/js/startup-index.js" defer></script>
+    <script src="../assets/js/startup-visuals.js" defer></script>
+  <script data-forgeweb-analytics>window.FW_ANALYTICS={"site": "foundry", "collector": "https://forgeweb-analytics.forgeweb-analytics-worker.workers.dev/collect"};
+/*! ForgeWeb Analytics | no cookies, no storage, no personal data */
+(function(w,d,n){var s=d.currentScript,c=w.FW_ANALYTICS||{};function a(k){return s&&s.getAttribute("data-"+k)}var t=c.site||a("site"),U=c.collector||a("collector"),L=c.local||(s&&s.hasAttribute("data-local"));if(!t||!U||n.webdriver)return;if(!L&&/^(localhost|127\.|\[::1\]|0\.0\.0\.0)/.test(location.hostname))return;function S(p){var l=location,q=new URLSearchParams(l.search),u={},r="";["source","medium","campaign","term","content"].forEach(function(k){var v=q.get("utm_"+k);if(v)u[k]=v.slice(0,100)});try{var h=new URL(d.referrer).hostname;if(h!==l.hostname)r=h}catch(e){}var b=JSON.stringify({s:t,p:p||l.pathname,r:r,u:u,w:screen.width});if(!(n.sendBeacon&&n.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,credentials:"omit"}).catch(function(){})}if(d.visibilityState==="prerender"){d.addEventListener("visibilitychange",function f(){if(d.visibilityState!=="prerender"){d.removeEventListener("visibilitychange",f);S()}})}else S();w.fwa=S})(window,document,navigator);</script>
+</head>
+<body class="foundry-page antialiased">
+<div id="header-slot"></div>
+
+<main>
+    <section class="foundry-page-hero pt-28">
+        <div class="mx-auto max-w-7xl px-4 pb-14 pt-14 sm:px-6 lg:px-8">
+            <span class="foundry-page-badge">Portland Index / Startup directory</span>
+            <h1 class="font-display mt-5 max-w-3xl text-4xl font-bold leading-[1.05] sm:text-5xl">Startups from Portland, Oregon, and nearby.</h1>
+            <p class="mt-6 max-w-2xl text-lg leading-8 text-white/80">Search companies that are running today, and the ones that were acquired, went public, or closed. Know one we missed? Add it.</p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a href="#directory" class="btn-primary">Browse startups</a>
+                <a href="#submit" class="btn-ghost border-white/20 bg-white/10 text-white hover:bg-white hover:text-ink">Add or correct a company</a>
+            </div>
+            <dl id="directory-stats" class="mt-10 grid max-w-3xl grid-cols-2 gap-6 sm:grid-cols-4"></dl>
+        </div>
+    </section>
+
+    <section id="directory" class="foundry-page-section scroll-mt-16 py-12">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-end justify-between gap-4">
+                <h2 class="font-display text-3xl font-bold text-ink">Directory</h2>
+                <div class="view-switch" role="group" aria-label="View">
+                    <button type="button" data-view="list" aria-pressed="true">List</button>
+                    <button type="button" data-view="map" aria-pressed="false">Map</button>
+                    <button type="button" data-view="connections" aria-pressed="false">Connections</button>
+                </div>
+            </div>
+            <form id="directory-filters" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5" role="search">
+                <label class="block sm:col-span-2"><span class="mb-2 block text-sm font-bold text-ink">Search</span><input class="form-input" name="q" type="search" autocomplete="off" placeholder="Name, city, or description"></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Status</span><select class="form-select" name="status" ><option value="active">Active</option><option value="exited">Exited</option><option value="defunct">Closed</option><option value="">All</option></select></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Region</span><select class="form-select" name="region" ><option value="">All regions</option><option value="portland-metro">Portland metro</option><option value="willamette-valley">Willamette Valley</option><option value="central-oregon">Central Oregon</option><option value="southern-oregon">Southern Oregon</option><option value="oregon-coast">Oregon coast</option><option value="eastern-oregon-gorge">Eastern Oregon and the Gorge</option><option value="sw-washington">Southwest Washington</option><option value="washington">Elsewhere in Washington</option><option value="idaho">Idaho</option><option value="unknown">Region not recorded</option></select></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Category</span><select class="form-select" name="category" ><option value="">All categories</option><option value="AI &amp; software">AI &amp; software</option><option value="Health &amp; bio">Health &amp; bio</option><option value="Climate &amp; energy">Climate &amp; energy</option><option value="Hardware &amp; semiconductors">Hardware &amp; semiconductors</option><option value="Food &amp; beverage">Food &amp; beverage</option><option value="Consumer products">Consumer products</option><option value="Fintech">Fintech</option><option value="Education &amp; community">Education &amp; community</option><option value="Other">Other</option><option value="unknown">Category not recorded</option></select></label>
+            </form>
+            <p id="directory-count" class="mt-6 text-sm font-semibold text-slatebrand" aria-live="polite">Loading companies…</p>
+            <div data-panel="list">
+            <ul id="directory-list" class="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3"></ul>
+            <div class="mt-8 text-center"><button id="directory-more" type="button" class="btn-ghost" style="display: none">Show more</button></div>
+            </div>
+
+            <div data-panel="map" class="viz mt-4" hidden>
+                <div class="viz-split">
+                    <figure class="foundry-page-card viz-frame">
+                        <div class="viz-toolbar" role="group" aria-label="Map area">
+                            <button type="button" data-zoom="region" aria-pressed="true">Whole region</button>
+                            <button type="button" data-zoom="metro" aria-pressed="false">Portland area</button>
+                        </div>
+                        <svg id="region-map" role="group" aria-label="Map of companies by city"></svg>
+                        <figcaption>Each circle is a city, sized by its number of companies. Only companies with a recorded city appear.</figcaption>
+                    </figure>
+                    <div id="map-detail" class="foundry-page-card viz-detail" aria-live="polite"></div>
+                </div>
+            </div>
+
+            <div data-panel="connections" class="viz mt-6" hidden>
+                <div class="viz-split">
+                    <figure class="foundry-page-card viz-frame">
+                        <div id="connection-kinds" class="viz-toolbar" role="group" aria-label="Kind of connection"></div>
+                        <svg id="connection-map" role="group" aria-label="Companies linked to origins, investors, and acquirers"></svg>
+                        <figcaption>Large circles are organizations and small dots are companies. Select either one to see its links and sources.</figcaption>
+                    </figure>
+                    <div id="connection-detail" class="foundry-page-card viz-detail" aria-live="polite"></div>
+                </div>
+            </div>
+            <p class="mt-10 max-w-3xl text-sm leading-6 text-slatebrand">Most entries come from the community-kept <a class="foundry-page-link" href="https://github.com/portland-startups/docs/blob/master/startups.rst" target="_blank" rel="noopener">portland-startups list on GitHub</a>, which covers Portland, the rest of Oregon, and Southwest Washington. We add companies found through our own research, each with a link to its source. Region and category are only shown where we have recorded them.</p>
+            <p class="mt-4 max-w-3xl text-sm leading-6 text-slatebrand">We use "startup" broadly here. Imported companies are the GitHub list's picks, and they include some established firms and local businesses. Cities come from the companies' own websites or our sources.</p>
+        </div>
+    </section>
+
+    <section id="submit" class="scroll-mt-16 bg-white py-16">
+        <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+            <h2 class="font-display text-3xl font-bold text-ink">Add or correct a company</h2>
+            <p class="mt-3 max-w-2xl text-slatebrand">We check each submission before it appears here. Your email is used only to follow up on this entry and is never shown.</p>
+            <form id="company-form" class="index-form-shell foundry-page-card mt-8 grid gap-5 p-5 sm:grid-cols-2 sm:p-8">
+                <label class="block sm:col-span-2"><span class="mb-2 block text-sm font-bold text-ink">What would you like to do?</span><select class="form-select" name="request_type" ><option value="add">Add a company</option><option value="correct">Correct an entry</option><option value="remove">Ask for an entry to be removed</option></select></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Company name *</span><input class="form-input" name="company_name" required maxlength="200" autocomplete="organization"></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Website *</span><input class="form-input" name="website" type="url" required maxlength="300" placeholder="https://"></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">City *</span><input class="form-input" name="city" required maxlength="100"></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Region *</span><select class="form-select" name="region" required><option value="">Choose one</option><option value="portland-metro">Portland metro</option><option value="willamette-valley">Willamette Valley</option><option value="central-oregon">Central Oregon</option><option value="southern-oregon">Southern Oregon</option><option value="oregon-coast">Oregon coast</option><option value="eastern-oregon-gorge">Eastern Oregon and the Gorge</option><option value="sw-washington">Southwest Washington</option><option value="washington">Elsewhere in Washington</option><option value="idaho">Idaho</option><option value="other">Somewhere else</option></select></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Category *</span><select class="form-select" name="category" required><option value="">Choose one</option><option value="AI &amp; software">AI &amp; software</option><option value="Health &amp; bio">Health &amp; bio</option><option value="Climate &amp; energy">Climate &amp; energy</option><option value="Hardware &amp; semiconductors">Hardware &amp; semiconductors</option><option value="Food &amp; beverage">Food &amp; beverage</option><option value="Consumer products">Consumer products</option><option value="Fintech">Fintech</option><option value="Education &amp; community">Education &amp; community</option><option value="Other">Other</option></select></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Year founded</span><input class="form-input" name="founded" type="number" min="1970" max="2100" inputmode="numeric"></label>
+                <label class="block sm:col-span-2"><span class="mb-2 block text-sm font-bold text-ink">What does it do, or what should we change? *</span><textarea class="form-textarea" name="description" rows="3" required maxlength="1000"></textarea></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Your email *</span><input class="form-input" name="contact_email" type="email" required maxlength="200" autocomplete="email"></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Your connection</span><select class="form-select" name="relationship" ><option value="founder">Founder or team member</option><option value="investor">Investor or advisor</option><option value="community">Someone in the community</option></select></label>
+                <div class="absolute -left-[9999px]" aria-hidden="true"><label>Leave this blank<input name="fax_number" tabindex="-1" autocomplete="off"></label></div>
+                <div class="flex flex-wrap items-center gap-4 sm:col-span-2">
+                    <button type="submit" class="btn-primary">Send to the Index</button>
+                    <a href="../register.html" class="foundry-page-link">Take the operations survey instead</a>
+                </div>
+                <div id="company-form-message" class="sm:col-span-2" role="status"></div>
+            </form>
+        </div>
+    </section>
+</main>
+
+<div id="footer-slot"></div>
+</body>
+</html>

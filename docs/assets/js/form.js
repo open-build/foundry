@@ -61,12 +61,15 @@ document.addEventListener("DOMContentLoaded", function() {
 
     try {
       const data = getFormDataObject();
+      // Bots fill the hidden field. Skip saving, but let them think it worked.
+      const isBot = Boolean(data.fax_number);
+      delete data.fax_number;
       if (turnstileToken) data.turnstile_token = turnstileToken;
       data.submitted_page = window.location.pathname;
       data.source = "first_city_foundry_index";
       data.reporting = buildReportingMetadata();
 
-      await submitIndexSurvey(data);
+      if (!isBot) await submitIndexSurvey(data);
       localStorage.removeItem(draftKey);
 
       showMessage("Your Index response has been recorded. Thank you for contributing to the benchmark.", "success");

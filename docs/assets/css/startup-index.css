@@ -1,0 +1,147 @@
+/* Startup directory: view switch, regional map, and connections view. */
+.viz {
+  --viz-land: #F8F7F3;
+  --viz-line: #D9D6CC;
+  --viz-border: #A9A698;
+  --viz-surface: #fff;
+  --viz-text: #0C1A20;
+  --viz-muted: #475569;
+  --viz-company: #7C8794;
+  --kind-origin: #C95F24;
+  --kind-investor: #2A78D6;
+  --kind-acquirer: #1B8A6B;
+}
+
+html[data-theme="dark"] .viz {
+  --viz-land: #1B2433;
+  --viz-line: #2C3747;
+  --viz-border: #566375;
+  --viz-surface: #111827;
+  --viz-text: #F8FAFC;
+  --viz-muted: #A3A9B3;
+  --viz-company: #8B96A5;
+  --kind-origin: #E07A3F;
+  --kind-investor: #4A90E2;
+  --kind-acquirer: #2FA583;
+}
+
+.view-switch,
+.viz-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.view-switch button,
+.viz-toolbar button {
+  align-items: center;
+  border: 1px solid rgba(15, 27, 42, 0.2);
+  border-radius: 8px;
+  color: inherit;
+  display: inline-flex;
+  font-size: 0.875rem;
+  font-weight: 600;
+  gap: 0.5rem;
+  min-height: 40px;
+  padding: 0 0.9rem;
+}
+
+.view-switch button[aria-pressed="true"],
+.viz-toolbar button[aria-pressed="true"] {
+  background: var(--foundry-ink);
+  border-color: var(--foundry-ink);
+  color: #fff;
+}
+
+html[data-theme="dark"] .view-switch button,
+html[data-theme="dark"] .viz-toolbar button {
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+html[data-theme="dark"] .view-switch button[aria-pressed="true"],
+html[data-theme="dark"] .viz-toolbar button[aria-pressed="true"] {
+  background: #F8FAFC;
+  color: #0C1A20;
+}
+
+.viz-split {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .viz-split { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .viz-detail { max-height: 720px; }
+}
+
+.viz-frame,
+.viz-detail {
+  padding: 1rem;
+}
+
+.viz-detail { overflow-y: auto; }
+
+.viz-frame svg {
+  display: block;
+  height: auto;
+  margin-top: 1rem;
+  overflow: hidden;
+  width: 100%;
+}
+
+.viz-frame figcaption {
+  color: var(--viz-muted);
+  font-size: 0.875rem;
+  margin-top: 0.75rem;
+}
+
+.viz text {
+  fill: var(--viz-text);
+  font-family: Inter, system-ui, sans-serif;
+  font-weight: 600;
+  paint-order: stroke;
+  pointer-events: none;
+  stroke: var(--viz-surface);
+  stroke-linejoin: round;
+}
+
+#region-map text { stroke: var(--viz-land); }
+.map-state { fill: var(--viz-land); stroke: var(--viz-border); }
+.map-county { fill: none; stroke: var(--viz-line); }
+.map-city circle.mark { fill: var(--kind-investor); fill-opacity: 0.75; stroke: var(--viz-surface); }
+
+.viz g[tabindex] { cursor: pointer; outline: none; }
+.viz g[tabindex]:hover .mark,
+.viz g[tabindex]:focus-visible .mark,
+.viz g.is-selected .mark { fill-opacity: 1; stroke: var(--viz-text); }
+
+.link-line { stroke: var(--viz-border); stroke-opacity: 0.55; }
+.is-dim { opacity: 0.12; }
+.viz-swatch {
+  border-radius: 50%;
+  display: inline-block;
+  flex: none;
+  height: 10px;
+  width: 10px;
+}
+
+.viz-detail h3 { font-size: 1.125rem; font-weight: 700; }
+.viz-detail p { color: var(--viz-muted); font-size: 0.875rem; margin-top: 0.25rem; }
+.viz-detail ul { margin-top: 0.75rem; }
+.viz-detail li { border-top: 1px solid var(--viz-line); font-size: 0.875rem; padding: 0.6rem 0; }
+.viz-detail li small { color: var(--viz-muted); display: block; font-size: 0.8125rem; }
+
+.viz-row {
+  align-items: center;
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: minmax(0, 1fr) 72px 2.5rem;
+  text-align: left;
+  width: 100%;
+}
+
+.viz-row:hover .viz-name,
+.viz-back:hover { text-decoration: underline; }
+.viz-bar { border-radius: 0 4px 4px 0; height: 8px; }
+.viz-value { font-variant-numeric: tabular-nums; text-align: right; }
+.viz-back { font-size: 0.875rem; font-weight: 600; margin-bottom: 0.75rem; min-height: 32px; }

@@ -1,0 +1,1367 @@
+{
+ "accumulus": {
+  "city": "Portland",
+  "location_source": "https://accumulus.com/terms/",
+  "state": "OR"
+ },
+ "act-on-software": {
+  "city": "Portland",
+  "location_source": "https://act-on.com/contact-us/",
+  "state": "OR"
+ },
+ "adre": {
+  "city": "Portland",
+  "location_source": "https://adre.dev/contact",
+  "state": "OR"
+ },
+ "aheadcomputing": {
+  "city": "Beaverton",
+  "location_source": "https://www.aheadcomputing.com/privacy-policy",
+  "state": "OR"
+ },
+ "airbrx": {
+  "city": "Portland",
+  "location_source": "https://airbrx.ai/privacy.html",
+  "state": "OR"
+ },
+ "airship": {
+  "city": "Portland",
+  "location_source": "https://www.airship.com/contact/",
+  "state": "OR"
+ },
+ "alchemon": {
+  "city": "Portland",
+  "location_source": "https://alchemon.net/termsandconditions/",
+  "state": "OR"
+ },
+ "alignicp": {
+  "city": "Portland",
+  "location_source": "https://www.alignicp.com",
+  "state": "OR"
+ },
+ "allegory-studios": {
+  "city": "Portland",
+  "location_source": "https://allegory.world",
+  "state": "OR"
+ },
+ "allgo": {
+  "city": "Portland",
+  "location_source": "https://canweallgo.com/",
+  "state": "OR"
+ },
+ "alma": {
+  "city": "Portland",
+  "location_source": "https://www.getalma.com/about/",
+  "state": "OR"
+ },
+ "alumbra-cellars": {
+  "city": "McMinnville",
+  "location_source": "https://www.alumbracellars.com",
+  "state": "OR"
+ },
+ "araceli-biosciences": {
+  "city": "Tigard",
+  "location_source": "https://www.aracelibio.com",
+  "state": "OR"
+ },
+ "aronora": {
+  "city": "Portland",
+  "location_source": "https://www.aronora.com",
+  "state": "OR"
+ },
+ "ascendarc": {
+  "city": "Beaverton",
+  "location_source": "https://www.ascendarc.com/terms-conditions",
+  "state": "OR"
+ },
+ "asknicely": {
+  "city": "Portland",
+  "location_source": "https://www.asknicely.com/about",
+  "state": "OR"
+ },
+ "assistiv-labs": {
+  "city": "White Salmon",
+  "location_source": "https://assistivlabs.com/terms",
+  "state": "WA"
+ },
+ "auspere": {
+  "city": "Portland",
+  "location_source": "https://auspere.ai/company",
+  "state": "OR"
+ },
+ "b-line": {
+  "city": "Portland",
+  "location_source": "https://b-linepdx.com",
+  "state": "OR"
+ },
+ "bakerpedia": {
+  "city": "Lake Oswego",
+  "location_source": "https://bakerpedia.com/privacy-policy/",
+  "state": "OR"
+ },
+ "barro": {
+  "city": "Gresham",
+  "location_source": "https://barrobakery.com",
+  "state": "OR"
+ },
+ "beeminder": {
+  "city": "Portland",
+  "location_source": "https://www.beeminder.com/contact",
+  "state": "OR"
+ },
+ "behca": {
+  "city": "Portland",
+  "location_source": "https://behca.com/contact-us/",
+  "state": "OR"
+ },
+ "beyond-pulse": {
+  "city": "Portland",
+  "location_source": "https://beyondpulse.com",
+  "state": "OR"
+ },
+ "bigleaf-networks": {
+  "city": "Tigard",
+  "location_source": "https://www.bigleaf.net/contact/",
+  "state": "OR"
+ },
+ "bikeportland": {
+  "city": "Portland",
+  "location_source": "https://bikeportland.org/contact",
+  "state": "OR"
+ },
+ "birch-biosciences": {
+  "city": "Portland",
+  "location_source": "https://www.birchbiosciences.com",
+  "state": "OR"
+ },
+ "black-earth-united": {
+  "city": "Portland",
+  "location_source": "https://blackearthunited.com/pages/about-us-1",
+  "state": "OR"
+ },
+ "bladerunner-energy": {
+  "city": "Bend",
+  "location_source": "https://www.bladerunnerenergy.com",
+  "state": "OR"
+ },
+ "boulder-care": {
+  "city": "Portland",
+  "location_source": "https://www.boulder.care",
+  "state": "OR"
+ },
+ "brandlive": {
+  "city": "Portland",
+  "location_source": "https://www.brandlive.com/contact",
+  "state": "OR"
+ },
+ "camp-yoshi": {
+  "city": "Portland",
+  "location_source": "https://campyoshi.com/policies/terms-of-service",
+  "state": "OR"
+ },
+ "candid-retail": {
+  "city": "Portland",
+  "location_source": "https://candidwholesale.com/about/",
+  "state": "OR"
+ },
+ "capfora-ai": {
+  "city": "Portland",
+  "location_source": "https://capfora.ai/terms-of-service",
+  "state": "OR"
+ },
+ "car-curious": {
+  "city": "Sherwood",
+  "location_source": "https://getcarcurious.com/privacy",
+  "state": "OR"
+ },
+ "carecost-estimate": {
+  "city": "Portland",
+  "location_source": "https://carecostestimate.com/about",
+  "state": "OR"
+ },
+ "carry": {
+  "city": "Portland",
+  "location_source": "https://www.thecarryapp.com",
+  "state": "OR"
+ },
+ "casa-de-ritual": {
+  "city": "Portland",
+  "location_source": "https://casaderitual.com",
+  "state": "OR"
+ },
+ "casemark": {
+  "city": "Portland",
+  "location_source": "https://casemark.com/terms-of-service",
+  "state": "OR"
+ },
+ "cendix": {
+  "city": "Lake Oswego",
+  "location_source": "https://www.cendix.com",
+  "state": "OR"
+ },
+ "centerspace-software": {
+  "city": "Corvallis",
+  "location_source": "https://www.centerspace.net/contact-us",
+  "state": "OR"
+ },
+ "chicktech": {
+  "city": "Portland",
+  "location_source": "https://www.chicktech.org/",
+  "state": "OR"
+ },
+ "cividata": {
+  "city": "Bend",
+  "location_source": "https://cividata.com/about",
+  "state": "OR"
+ },
+ "classhero": {
+  "city": "Vancouver",
+  "location_source": "https://classhero.com",
+  "state": "WA"
+ },
+ "clicky": {
+  "city": "Milwaukie",
+  "location_source": "https://clicky.com/terms/privacy",
+  "state": "OR"
+ },
+ "cloud-campaign": {
+  "city": "Portland",
+  "location_source": "https://www.cloudcampaign.com:443/contact",
+  "state": "OR"
+ },
+ "cloudmanic-labs": {
+  "city": "Newberg",
+  "location_source": "https://cloudmanic.com",
+  "state": "OR"
+ },
+ "clutch-play-games": {
+  "city": "Portland",
+  "location_source": "https://clutchplaygames.com/cp/terms/",
+  "state": "OR"
+ },
+ "community-energy-labs": {
+  "city": "Portland",
+  "location_source": "https://communityenergylabs.com/privacy-policy/",
+  "state": "OR"
+ },
+ "concrete5": {
+  "city": "Portland",
+  "location_source": "https://www.concretecms.com/about/legal/privacy-policy",
+  "state": "OR"
+ },
+ "creative-homies": {
+  "city": "Portland",
+  "location_source": "https://www.creativehomies.com/",
+  "state": "OR"
+ },
+ "creole-me-up": {
+  "city": "Portland",
+  "location_source": "https://creolemeup.com/pages/about-our-founder-elsy",
+  "state": "OR"
+ },
+ "customer-io": {
+  "city": "Beaverton",
+  "location_source": "https://customer.io/legal/privacy-policy",
+  "state": "OR"
+ },
+ "cytodyn": {
+  "city": "Vancouver",
+  "location_source": "https://www.cytodyn.com/contact",
+  "state": "WA"
+ },
+ "d8taops": {
+  "city": "Beaverton",
+  "location_source": "https://www.d8taops.com",
+  "state": "OR"
+ },
+ "dappled-tonic": {
+  "city": "Portland",
+  "location_source": "https://www.dappledtonic.com",
+  "state": "OR"
+ },
+ "data-speaks": {
+  "city": "Portland",
+  "location_source": "https://dataspeaks.ai",
+  "state": "OR"
+ },
+ "deadstock-coffee": {
+  "city": "Portland",
+  "location_source": "https://deadstockcoffee.com",
+  "state": "OR"
+ },
+ "decky": {
+  "city": "Portland",
+  "location_source": "https://decky.ai/privacy",
+  "state": "OR"
+ },
+ "defunkify": {
+  "city": "Eugene",
+  "location_source": "https://defunkify.com/policies/terms-of-service",
+  "state": "OR"
+ },
+ "dialsmith": {
+  "city": "Portland",
+  "location_source": "https://www.dialsmith.com/company/",
+  "state": "OR"
+ },
+ "digital-trends": {
+  "city": "Portland",
+  "location_source": "https://www.digitaltrends.com",
+  "state": "OR"
+ },
+ "disputed-ai": {
+  "city": "Portland",
+  "location_source": "https://disputed.ai/about",
+  "state": "OR"
+ },
+ "doctor-notes": {
+  "city": "Portland",
+  "location_source": "https://getdoctornotes.com/terms-conditions/",
+  "state": "OR"
+ },
+ "dtocs": {
+  "city": "Portland",
+  "location_source": "https://dtocs.com/pages/contact",
+  "state": "OR"
+ },
+ "dust-moto": {
+  "city": "Bend",
+  "location_source": "https://www.dustmoto.com",
+  "state": "OR"
+ },
+ "dutchie": {
+  "city": "Bend",
+  "location_source": "https://dutchie.com/business/about",
+  "state": "OR"
+ },
+ "eclypsium": {
+  "city": "Portland",
+  "location_source": "https://eclypsium.com/company/contact/",
+  "state": "OR"
+ },
+ "ecozoom": {
+  "city": "Portland",
+  "location_source": "https://ecozoom.myshopify.com/pages/terms-conditions",
+  "state": "OR"
+ },
+ "elevation-lab": {
+  "city": "Portland",
+  "location_source": "https://www.elevationlab.com/pages/privacy-policy",
+  "state": "OR"
+ },
+ "ella-dean": {
+  "city": "Portland",
+  "location_source": "https://elladean.com/pages/about-us",
+  "state": "OR"
+ },
+ "empyrean-defense": {
+  "city": "Bend",
+  "location_source": "https://empyreandefense.com",
+  "state": "OR"
+ },
+ "entp": {
+  "city": "Portland",
+  "location_source": "http://entp.com/contact/",
+  "state": "OR"
+ },
+ "ether-form": {
+  "city": "McMinnville",
+  "location_source": "https://etherform.com",
+  "state": "OR"
+ },
+ "everydeveloper": {
+  "city": "Portland",
+  "location_source": "https://everydeveloper.com/privacy/",
+  "state": "OR"
+ },
+ "experitas": {
+  "city": "Portland",
+  "location_source": "https://experitas.com/contact",
+  "state": "OR"
+ },
+ "exterro": {
+  "city": "Portland",
+  "location_source": "https://www.exterro.com/about/contact-us",
+  "state": "OR"
+ },
+ "eyeonize": {
+  "city": "Bend",
+  "location_source": "https://eyeonize.com/",
+  "state": "OR"
+ },
+ "facteus": {
+  "city": "Portland",
+  "location_source": "https://facteus.com/",
+  "state": "OR"
+ },
+ "fairly": {
+  "city": "Portland",
+  "location_source": "https://www.fairly.com/general-terms-of-service",
+  "state": "OR"
+ },
+ "fat-cupcake": {
+  "city": "Oregon City",
+  "location_source": "https://fatcupcake.com/contact-us/",
+  "state": "OR"
+ },
+ "field-day": {
+  "city": "Portland",
+  "location_source": "https://www.fieldday.com/contact",
+  "state": "OR"
+ },
+ "finnegan-the-dragon": {
+  "city": "Hillsboro",
+  "location_source": "https://finneganthedragon.com/policies/contact-information",
+  "state": "OR"
+ },
+ "fior-innovations": {
+  "city": "Bend",
+  "location_source": "https://fiorinnovations.com/",
+  "state": "OR"
+ },
+ "flex-axion": {
+  "city": "Battle Ground",
+  "location_source": "https://flexaxion.com",
+  "state": "WA"
+ },
+ "floragenex": {
+  "city": "Beaverton",
+  "location_source": "https://www.floragenex.com/contact-us",
+  "state": "OR"
+ },
+ "flourish-spices-and-african-food": {
+  "city": "Salem",
+  "location_source": "https://flourishafricanmart.com",
+  "state": "OR"
+ },
+ "flowmind": {
+  "city": "Portland",
+  "location_source": "https://www.flowmind.tech/",
+  "state": "OR"
+ },
+ "fmyi": {
+  "city": "Portland",
+  "location_source": "https://www.grouptrail.com/terms/",
+  "state": "OR"
+ },
+ "foodi-menus": {
+  "city": "Portland",
+  "location_source": "https://www.foodi-menus.com/terms-and-conditions",
+  "state": "OR"
+ },
+ "fridie-outdoors": {
+  "city": "Beaverton",
+  "location_source": "https://fridieoutdoors.com/terms-of-service",
+  "state": "OR"
+ },
+ "funnelbox": {
+  "city": "Portland",
+  "location_source": "https://funnelbox.com/",
+  "state": "OR"
+ },
+ "futureplay-sports": {
+  "city": "Happy Valley",
+  "location_source": "https://futureplaysports.info/",
+  "state": "OR"
+ },
+ "gabbi": {
+  "city": "Portland",
+  "location_source": "https://www.gabbi.com/terms/",
+  "state": "OR"
+ },
+ "galois": {
+  "city": "Portland",
+  "location_source": "https://www.galois.com",
+  "state": "OR"
+ },
+ "garliki": {
+  "city": "Portland",
+  "location_source": "https://www.garlikipaste.com",
+  "state": "OR"
+ },
+ "glidecycle": {
+  "city": "Cornelius",
+  "location_source": "https://glidecycle.com/contact/",
+  "state": "OR"
+ },
+ "good-gesture": {
+  "city": "Portland",
+  "location_source": "https://www.goodgestureapp.com",
+  "state": "OR"
+ },
+ "goumi": {
+  "city": "Beaverton",
+  "location_source": "https://goumikids.com/policies/terms-of-service",
+  "state": "OR"
+ },
+ "gridstor": {
+  "city": "Portland",
+  "location_source": "https://gridstor.com/contact/",
+  "state": "OR"
+ },
+ "grovemade": {
+  "city": "Portland",
+  "location_source": "https://grovemade.com/privacy-policy/",
+  "state": "OR"
+ },
+ "handful": {
+  "city": "Portland",
+  "location_source": "https://handful.com",
+  "state": "OR"
+ },
+ "harmonee-ai": {
+  "city": "Klamath Falls",
+  "location_source": "https://harmonee.ai",
+  "state": "OR"
+ },
+ "heart-hustle-productions": {
+  "city": "Portland",
+  "location_source": "https://heartandhustleproductions.com/about-1",
+  "state": "OR"
+ },
+ "heck-brewing": {
+  "city": "Portland",
+  "location_source": "https://heckbrewing.com",
+  "state": "OR"
+ },
+ "hedy": {
+  "city": "Portland",
+  "location_source": "https://www.hedy.ai/contact/",
+  "state": "OR"
+ },
+ "hemex-health": {
+  "city": "Portland",
+  "location_source": "https://www.hemexhealth.com/contact-hemex-health-international",
+  "state": "OR"
+ },
+ "hibisbloom": {
+  "city": "Portland",
+  "location_source": "https://www.hibisbloom.com",
+  "state": "OR"
+ },
+ "hilos": {
+  "city": "Portland",
+  "location_source": "https://www.hilos.studio/terms-and-conditions/",
+  "state": "OR"
+ },
+ "hirelyai": {
+  "city": "Keizer",
+  "location_source": "https://www.hirelyai.com/terms",
+  "state": "OR"
+ },
+ "holm-made-toffee": {
+  "city": "Bend",
+  "location_source": "https://holmmadetoffee.com",
+  "state": "OR"
+ },
+ "honey-mama-s": {
+  "city": "Portland",
+  "location_source": "https://honeymamas.com/pages/about-us",
+  "state": "OR"
+ },
+ "house-happy": {
+  "city": "Portland",
+  "location_source": "https://househappy.com/",
+  "state": "OR"
+ },
+ "humankind-homes": {
+  "city": "Scappoose",
+  "location_source": "https://www.humankindhomes.com",
+  "state": "OR"
+ },
+ "hydrolix": {
+  "city": "Portland",
+  "location_source": "https://hydrolix.io/",
+  "state": "OR"
+ },
+ "icon-savings-plan": {
+  "city": "Portland",
+  "location_source": "https://iconsavingsplan.com",
+  "state": "OR"
+ },
+ "instant-rap-airhorn": {
+  "city": "Portland",
+  "location_source": "https://www.instantrapairhorn.com/",
+  "state": "OR"
+ },
+ "instrument": {
+  "city": "Portland",
+  "location_source": "https://www.instrument.com",
+  "state": "OR"
+ },
+ "intrinsic-shaving": {
+  "city": "Hillsboro",
+  "location_source": "https://www.intrinsicshaving.com",
+  "state": "OR"
+ },
+ "invivo-biosystems": {
+  "city": "Eugene",
+  "location_source": "https://invivobiosystems.com",
+  "state": "OR"
+ },
+ "joescan": {
+  "city": "Vancouver",
+  "location_source": "https://joescan.com",
+  "state": "WA"
+ },
+ "kairo": {
+  "city": "Portland",
+  "location_source": "https://kairoapp.co/privacy-policy",
+  "state": "OR"
+ },
+ "kannact": {
+  "city": "Beaverton",
+  "location_source": "https://kannact.com/",
+  "state": "OR"
+ },
+ "keen": {
+  "city": "Portland",
+  "location_source": "https://www.keenfootwear.com/pages/privacy-policy",
+  "state": "OR"
+ },
+ "kivo": {
+  "city": "Portland",
+  "location_source": "https://kivo.io/contact-us",
+  "state": "OR"
+ },
+ "knapsack": {
+  "city": "Portland",
+  "location_source": "https://www.knapsack.cloud/legal/privacy",
+  "state": "OR"
+ },
+ "kokeena": {
+  "city": "Portland",
+  "location_source": "https://www.kokeena.com/",
+  "state": "OR"
+ },
+ "lac-to-love": {
+  "city": "Portland",
+  "location_source": "https://www.lactolove.com",
+  "state": "OR"
+ },
+ "legitscript": {
+  "city": "Portland",
+  "location_source": "https://www.legitscript.com/contact/",
+  "state": "OR"
+ },
+ "let-em-cook": {
+  "city": "Portland",
+  "location_source": "https://letemcookpdx.com",
+  "state": "OR"
+ },
+ "lichen-leaf": {
+  "city": "Portland",
+  "location_source": "https://www.lichenleaf.com",
+  "state": "OR"
+ },
+ "life2launch": {
+  "city": "Portland",
+  "location_source": "https://www.life2launch.com",
+  "state": "OR"
+ },
+ "liminal-labs": {
+  "city": "Portland",
+  "location_source": "https://www.liminal.sh",
+  "state": "OR"
+ },
+ "livestock-framing": {
+  "city": "Portland",
+  "location_source": "https://livestockframing.com/",
+  "state": "OR"
+ },
+ "lobbysherpa": {
+  "city": "Sherwood",
+  "location_source": "https://lobbysherpa.com/terms",
+  "state": "OR"
+ },
+ "looptworks": {
+  "city": "Gresham",
+  "location_source": "https://looptworks.com",
+  "state": "OR"
+ },
+ "lucid-meetings": {
+  "city": "Portland",
+  "location_source": "https://www.lucidmeetings.com/about",
+  "state": "OR"
+ },
+ "lucky-and-loyal": {
+  "city": "Portland",
+  "location_source": "https://luckyandloyal.com/pages/contact-us",
+  "state": "OR"
+ },
+ "lume": {
+  "city": "Portland",
+  "location_source": "https://www.lumehome.com/",
+  "state": "OR"
+ },
+ "lumen-learning": {
+  "city": "Portland",
+  "location_source": "https://lumenlearning.com",
+  "state": "OR"
+ },
+ "lumencor": {
+  "city": "Beaverton",
+  "location_source": "https://lumencor.com",
+  "state": "OR"
+ },
+ "luxefly-basecamp": {
+  "city": "Eugene",
+  "location_source": "https://luxeflybasecamp.com/pages/about",
+  "state": "OR"
+ },
+ "madorra": {
+  "city": "Portland",
+  "location_source": "https://www.madorra.com",
+  "state": "OR"
+ },
+ "manny-s-choice": {
+  "city": "Oregon City",
+  "location_source": "https://mannyschoiceflour.com",
+  "state": "OR"
+ },
+ "maple-xo": {
+  "city": "Portland",
+  "location_source": "https://maplexo.com/pages/contact",
+  "state": "OR"
+ },
+ "mapricot": {
+  "city": "Portland",
+  "location_source": "https://mapricot.com",
+  "state": "OR"
+ },
+ "mate-party": {
+  "city": "Portland",
+  "location_source": "https://drinkmateparty.com/policies/contact-information",
+  "state": "OR"
+ },
+ "mebot-ai": {
+  "city": "Portland",
+  "location_source": "https://www.mebot.ai/terms",
+  "state": "OR"
+ },
+ "medzero": {
+  "city": "Portland",
+  "location_source": "https://medzero.com/terms-of-service/",
+  "state": "OR"
+ },
+ "meetsies": {
+  "city": "Portland",
+  "location_source": "https://meetsies.com/meetsies-privacy-policy/",
+  "state": "OR"
+ },
+ "mirye-software-publishing": {
+  "city": "Beaverton",
+  "location_source": "https://www.mirye.net/terms-of-use",
+  "state": "OR"
+ },
+ "mister-ok-s-essentials": {
+  "city": "Portland",
+  "location_source": "https://www.misteroksessentials.com",
+  "state": "OR"
+ },
+ "momotaro-apotheca": {
+  "city": "Portland",
+  "location_source": "https://momotaroapotheca.com/policies/contact-information",
+  "state": "OR"
+ },
+ "motorized-precision": {
+  "city": "Clackamas",
+  "location_source": "https://www.motorizedprecision.com",
+  "state": "OR"
+ },
+ "mueon": {
+  "city": "Hillsboro",
+  "location_source": "https://mueon.com/contact.html",
+  "state": "OR"
+ },
+ "nano3d-systems": {
+  "city": "Corvallis",
+  "location_source": "https://nano3dsystems.com/",
+  "state": "OR"
+ },
+ "naturequant": {
+  "city": "Bend",
+  "location_source": "https://www.naturequant.com",
+  "state": "OR"
+ },
+ "nebuclear-md": {
+  "city": "Portland",
+  "location_source": "https://nebuclear.com",
+  "state": "OR"
+ },
+ "nexgarden": {
+  "city": "Portland",
+  "location_source": "https://www.nexgarden.com",
+  "state": "OR"
+ },
+ "odd-notion": {
+  "city": "Portland",
+  "location_source": "https://oddnotion.com",
+  "state": "OR"
+ },
+ "odin-materials": {
+  "city": "Ontario",
+  "location_source": "https://www.odinmaterials.com",
+  "state": "OR"
+ },
+ "offscript": {
+  "city": "Ashland",
+  "location_source": "https://www.offscript.app/terms-of-service",
+  "state": "OR"
+ },
+ "oido": {
+  "city": "Vancouver",
+  "location_source": "https://oidohear.com",
+  "state": "WA"
+ },
+ "omorpho": {
+  "city": "Portland",
+  "location_source": "https://omorpho.com/policies/terms-of-use",
+  "state": "OR"
+ },
+ "onboard-dynamics": {
+  "city": "Bend",
+  "location_source": "https://onboarddynamics.com",
+  "state": "OR"
+ },
+ "optagen": {
+  "city": "Portland",
+  "location_source": "https://optagen.ai/terms",
+  "state": "OR"
+ },
+ "orca": {
+  "city": "Portland",
+  "location_source": "https://orca.security/about/contact/",
+  "state": "OR"
+ },
+ "orox-leather-co": {
+  "city": "Portland",
+  "location_source": "https://www.oroxleather.com/pages/orox-leather-co-privacy-statement-and-agreement-to-terms",
+  "state": "OR"
+ },
+ "osheru": {
+  "city": "Bend",
+  "location_source": "https://www.ziplyft.com/",
+  "state": "OR"
+ },
+ "overwatch-imaging": {
+  "city": "Hood River",
+  "location_source": "https://www.overwatchimaging.com/contact",
+  "state": "OR"
+ },
+ "panic": {
+  "city": "Portland",
+  "location_source": "https://panic.com/",
+  "state": "OR"
+ },
+ "parra-wine-co": {
+  "city": "Dallas",
+  "location_source": "https://www.parrawineco.com",
+  "state": "OR"
+ },
+ "patchmarks": {
+  "city": "Milwaukie",
+  "location_source": "https://www.patchmarks.com/policies/contact-information",
+  "state": "OR"
+ },
+ "payrange": {
+  "city": "Portland",
+  "location_source": "https://payrange.com",
+  "state": "OR"
+ },
+ "penderia-technologies": {
+  "city": "Eugene",
+  "location_source": "https://www.penderia.com",
+  "state": "OR"
+ },
+ "perfect-company": {
+  "city": "Vancouver",
+  "location_source": "https://www.perfect.tech/",
+  "state": "WA"
+ },
+ "permeta": {
+  "city": "Portland",
+  "location_source": "https://www.permeta.ai/about-us",
+  "state": "OR"
+ },
+ "phosio-corporation": {
+  "city": "Corvallis",
+  "location_source": "https://www.phosio.com",
+  "state": "OR"
+ },
+ "photon-marine": {
+  "city": "Portland",
+  "location_source": "https://www.photonmarine.com",
+  "state": "OR"
+ },
+ "physician-relocation-specialists": {
+  "city": "Portland",
+  "location_source": "https://physicianrelocations.com/",
+  "state": "OR"
+ },
+ "pjrc": {
+  "city": "Sherwood",
+  "location_source": "https://www.pjrc.com/about/contact.html",
+  "state": "OR"
+ },
+ "planet-argon": {
+  "city": "Portland",
+  "location_source": "https://www.planetargon.com",
+  "state": "OR"
+ },
+ "plentiful": {
+  "city": "Portland",
+  "location_source": "https://www.plentiful.ai/",
+  "state": "OR"
+ },
+ "plumbuddy": {
+  "city": "Portland",
+  "location_source": "https://plumbuddy.co/pages/terms-of-use",
+  "state": "OR"
+ },
+ "poached-jobs": {
+  "city": "Portland",
+  "location_source": "https://poachedjobs.com/jobs/all/portland+or",
+  "state": "OR"
+ },
+ "polk-apothecary": {
+  "city": "Portland",
+  "location_source": "https://polkapothecary.com",
+  "state": "OR"
+ },
+ "porkbun": {
+  "city": "Tigard",
+  "location_source": "https://porkbun.com",
+  "state": "OR"
+ },
+ "portland-bee-balm": {
+  "city": "Portland",
+  "location_source": "https://portlandbeebalm.com",
+  "state": "OR"
+ },
+ "portland-design-works": {
+  "city": "Portland",
+  "location_source": "https://ridepdw.com/pages/contact",
+  "state": "OR"
+ },
+ "portland-gear": {
+  "city": "Portland",
+  "location_source": "https://portlandgear.com/pages/locations",
+  "state": "OR"
+ },
+ "positron-charging": {
+  "city": "Vancouver",
+  "location_source": "https://positroncharging.com",
+  "state": "WA"
+ },
+ "powerlattice": {
+  "city": "Vancouver",
+  "location_source": "https://www.powerlatticeinc.com/about",
+  "state": "WA"
+ },
+ "premisys": {
+  "city": "Portland",
+  "location_source": "https://premisys.ai",
+  "state": "OR"
+ },
+ "prestavi": {
+  "city": "Camas",
+  "location_source": "https://prestavi.com/legal/terms",
+  "state": "WA"
+ },
+ "provenance-chain-network": {
+  "city": "Portland",
+  "location_source": "https://www.theprovenancechain.com/contact",
+  "state": "OR"
+ },
+ "proxylity": {
+  "city": "Portland",
+  "location_source": "https://www.proxylity.com/about.html",
+  "state": "OR"
+ },
+ "puffin-drinkwear": {
+  "city": "Bend",
+  "location_source": "https://puffindrinkwear.com/pages/contact-us",
+  "state": "OR"
+ },
+ "quickreader": {
+  "city": "Beaverton",
+  "location_source": "https://www.quickreader.net/contact.html",
+  "state": "OR"
+ },
+ "raft-syrups": {
+  "city": "Portland",
+  "location_source": "https://raftsyrups.com",
+  "state": "OR"
+ },
+ "ranger-ev": {
+  "city": "Portland",
+  "location_source": "https://www.rangerev.co",
+  "state": "OR"
+ },
+ "realwear": {
+  "city": "Vancouver",
+  "location_source": "https://www.realwear.com/",
+  "state": "WA"
+ },
+ "reimbi": {
+  "city": "Portland",
+  "location_source": "https://reimbi.com/privacy-policy",
+  "state": "OR"
+ },
+ "reliancecm": {
+  "city": "Corvallis",
+  "location_source": "https://reliancecm.com/",
+  "state": "OR"
+ },
+ "remco-tools": {
+  "city": "Portland",
+  "location_source": "https://www.remcotools.com/pages/privacy-policy",
+  "state": "OR"
+ },
+ "responsive": {
+  "city": "Portland",
+  "location_source": "https://www.responsive.io/legal/privacy-policy",
+  "state": "OR"
+ },
+ "revant-optics": {
+  "city": "Portland",
+  "location_source": "https://www.revantoptics.com/policies/terms-of-service",
+  "state": "OR"
+ },
+ "revyse": {
+  "city": "Bend",
+  "location_source": "https://revyse.com/terms-of-use",
+  "state": "OR"
+ },
+ "rose-city-games": {
+  "city": "Portland",
+  "location_source": "https://www.rosecitygames.com/about-us",
+  "state": "OR"
+ },
+ "rs-works": {
+  "city": "Portland",
+  "location_source": "https://resumescripter.com/contact-us",
+  "state": "OR"
+ },
+ "rule42": {
+  "city": "Lake Oswego",
+  "location_source": "https://rule42.com/terms",
+  "state": "OR"
+ },
+ "rumpl": {
+  "city": "Portland",
+  "location_source": "https://www.rumpl.com/pages/contact",
+  "state": "OR"
+ },
+ "salsas-del-barrio": {
+  "city": "Portland",
+  "location_source": "https://salsasdelbarrio.com",
+  "state": "OR"
+ },
+ "samson-sky": {
+  "city": "Prineville",
+  "location_source": "https://www.samsonsky.com",
+  "state": "OR"
+ },
+ "savorease": {
+  "city": "Portland",
+  "location_source": "https://savorease.com",
+  "state": "OR"
+ },
+ "scratch-treats": {
+  "city": "Portland",
+  "location_source": "https://scratchtreats.com",
+  "state": "OR"
+ },
+ "scribbletone": {
+  "city": "Portland",
+  "location_source": "https://www.scribbletone.com/about",
+  "state": "OR"
+ },
+ "seamus-golf": {
+  "city": "Beaverton",
+  "location_source": "https://www.seamusgolf.com",
+  "state": "OR"
+ },
+ "sellerengine-software": {
+  "city": "Portland",
+  "location_source": "https://sellerengine.com/terms-of-service/",
+  "state": "OR"
+ },
+ "sheba-farm": {
+  "city": "Eugene",
+  "location_source": "https://www.shebafarm.com/contact/",
+  "state": "OR"
+ },
+ "sheerid": {
+  "city": "Portland",
+  "location_source": "https://www.sheerid.com/contact-us/",
+  "state": "OR"
+ },
+ "shelpful": {
+  "city": "Portland",
+  "location_source": "https://shelpful.com/terms",
+  "state": "OR"
+ },
+ "shift-naturals": {
+  "city": "Bend",
+  "location_source": "https://enjoyshift.com/pages/contact",
+  "state": "OR"
+ },
+ "sibeiho": {
+  "city": "Portland",
+  "location_source": "https://sibeiho.com/pages/about-us",
+  "state": "OR"
+ },
+ "skypoint": {
+  "city": "Portland",
+  "location_source": "https://skypoint.ai",
+  "state": "OR"
+ },
+ "smarsh": {
+  "city": "Portland",
+  "location_source": "https://www.smarsh.com/legal-website-terms-conditions",
+  "state": "OR"
+ },
+ "smith-teamaker": {
+  "city": "Portland",
+  "location_source": "https://www.smithtea.com/pages/contact-us",
+  "state": "OR"
+ },
+ "sokolife": {
+  "city": "Eugene",
+  "location_source": "https://sokolife.com",
+  "state": "OR"
+ },
+ "solid-carbon": {
+  "city": "McMinnville",
+  "location_source": "https://solid-carbon.com/terms-of-service",
+  "state": "OR"
+ },
+ "spiritworks-software": {
+  "city": "Independence",
+  "location_source": "https://productivity-software.com",
+  "state": "OR"
+ },
+ "spoken": {
+  "city": "Portland",
+  "location_source": "https://www.spoken.press/",
+  "state": "OR"
+ },
+ "spork-bytes": {
+  "city": "Portland",
+  "location_source": "https://www.sporkbytes.com",
+  "state": "OR"
+ },
+ "sqwad": {
+  "city": "Portland",
+  "location_source": "https://www.sqwadhq.com",
+  "state": "OR"
+ },
+ "stageworks": {
+  "city": "Portland",
+  "location_source": "https://stageworks.com",
+  "state": "OR"
+ },
+ "studson": {
+  "city": "Sherwood",
+  "location_source": "https://studson.com",
+  "state": "OR"
+ },
+ "surgivance": {
+  "city": "Portland",
+  "location_source": "https://surgivance.com",
+  "state": "OR"
+ },
+ "swa-technology": {
+  "city": "Vancouver",
+  "location_source": "https://swa-ai.com/contact/",
+  "state": "WA"
+ },
+ "tanglewood-beverage-company": {
+  "city": "Portland",
+  "location_source": "https://www.tanglewoodbevco.com/pages/community-contact",
+  "state": "OR"
+ },
+ "tau-science-corporation": {
+  "city": "Cornelius",
+  "location_source": "http://tauscience.com",
+  "state": "OR"
+ },
+ "teak": {
+  "city": "Portland",
+  "location_source": "https://teak.io/legal/privacy-policy",
+  "state": "OR"
+ },
+ "tellagence": {
+  "city": "Portland",
+  "location_source": "https://tellagence.ai",
+  "state": "OR"
+ },
+ "thatdot": {
+  "city": "Portland",
+  "location_source": "https://www.thatdot.com/privacy/",
+  "state": "OR"
+ },
+ "the-av-department": {
+  "city": "Portland",
+  "location_source": "https://theavdept.com/",
+  "state": "OR"
+ },
+ "the-fullbright-company": {
+  "city": "Portland",
+  "location_source": "https://fullbrig.ht",
+  "state": "OR"
+ },
+ "the-magic-highlighter": {
+  "city": "Portland",
+  "location_source": "https://themagichighlighter.com/contact/",
+  "state": "OR"
+ },
+ "thread": {
+  "city": "West Linn",
+  "location_source": "https://www.thread.app/terms",
+  "state": "OR"
+ },
+ "tkg-security": {
+  "city": "Battle Ground",
+  "location_source": "https://www.tkg-security.com/privacy",
+  "state": "WA"
+ },
+ "to-the-source": {
+  "city": "Portland",
+  "location_source": "https://tothesource.com/terms-and-conditions",
+  "state": "OR"
+ },
+ "trace-biosciences": {
+  "city": "Beaverton",
+  "location_source": "https://www.trace-bio.com/contact-1",
+  "state": "OR"
+ },
+ "transformative-optics": {
+  "city": "Portland",
+  "location_source": "https://www.transformativeoptics.com",
+  "state": "OR"
+ },
+ "trew": {
+  "city": "Hood River",
+  "location_source": "https://trewgear.com/",
+  "state": "OR"
+ },
+ "triagenics": {
+  "city": "Redmond",
+  "location_source": "https://triagenics.com/terms-of-use/",
+  "state": "OR"
+ },
+ "trovatrip": {
+  "city": "Portland",
+  "location_source": "https://trovatrip.com/company/contact-us",
+  "state": "OR"
+ },
+ "trunknode": {
+  "city": "Beaverton",
+  "location_source": "https://trunknode.com/privacy",
+  "state": "OR"
+ },
+ "tyfone": {
+  "city": "Portland",
+  "location_source": "https://tyfone.com",
+  "state": "OR"
+ },
+ "unosquare": {
+  "city": "Portland",
+  "location_source": "https://www.unosquare.com/contact-us/",
+  "state": "OR"
+ },
+ "utensile": {
+  "city": "Portland",
+  "location_source": "https://www.utensile.com",
+  "state": "OR"
+ },
+ "valaurum": {
+  "city": "Portland",
+  "location_source": "https://valaurum.com",
+  "state": "OR"
+ },
+ "vetsource": {
+  "city": "Portland",
+  "location_source": "https://vetsource.com/contact-us/",
+  "state": "OR"
+ },
+ "villafact": {
+  "city": "Portland",
+  "location_source": "https://villafact.com",
+  "state": "OR"
+ },
+ "vobo": {
+  "city": "Portland",
+  "location_source": "https://vobo.com",
+  "state": "OR"
+ },
+ "voodoo-doughnut": {
+  "city": "Portland",
+  "location_source": "https://voodoodoughnut.com/locations/",
+  "state": "OR"
+ },
+ "vuetastic-jerky": {
+  "city": "Salem",
+  "location_source": "https://vuetasticjerky.com/contact-1",
+  "state": "OR"
+ },
+ "way-of-being": {
+  "city": "Portland",
+  "location_source": "https://wayofbeing.co/pages/contact-us",
+  "state": "OR"
+ },
+ "wayfinder": {
+  "city": "Beaverton",
+  "location_source": "https://www.withwayfinder.com/",
+  "state": "OR"
+ },
+ "we-must-mustard": {
+  "city": "Portland",
+  "location_source": "https://wemustmustard.com/policies/contact-information",
+  "state": "OR"
+ },
+ "wildfang": {
+  "city": "Portland",
+  "location_source": "https://www.wildfang.com/pages/terms-and-conditions",
+  "state": "OR"
+ },
+ "wolves-people-farmhouse-brewery": {
+  "city": "Newberg",
+  "location_source": "https://www.wolvesandpeople.com",
+  "state": "OR"
+ },
+ "woobox": {
+  "city": "Vancouver",
+  "location_source": "https://woobox.com/terms",
+  "state": "WA"
+ },
+ "works-electric": {
+  "city": "Portland",
+  "location_source": "https://www.works-electric.com/about",
+  "state": "OR"
+ },
+ "yorkshire-interactive": {
+  "city": "Portland",
+  "location_source": "http://yorkshireinteractive.com/",
+  "state": "OR"
+ },
+ "zincfive": {
+  "city": "Tualatin",
+  "location_source": "https://zincfive.com/contact/",
+  "state": "OR"
+ },
+ "zippin-bio": {
+  "city": "Corvallis",
+  "location_source": "https://www.zippinbio.com",
+  "state": "OR"
+ },
+ "zoom": {
+  "city": "Tigard",
+  "location_source": "https://www.zoomcare.com/",
+  "state": "OR"
+ }
+}

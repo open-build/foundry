@@ -132,6 +132,20 @@ To publish a new episode:
 
 The generator writes both `producer/ledger/shows/foundry/feed.xml` and `docs/producer/ledger/shows/foundry/feed.xml`.
 
+### Regional Startup Directory
+`docs/data/startups.json` (shown at `/pages/startup-index.html`) is generated; don't edit it by hand. Its inputs are in `website/content/startup-index/`:
+
+- `portland-startups.rst`: snapshot of the [community list](https://github.com/portland-startups/docs/blob/master/startups.rst).
+- `additions.json`: companies from our research or the form. Each needs an `evidence` link.
+- `needs-review.json`: researched companies we couldn't confirm, with the reason. Not published; move one to `additions.json` once checked.
+- `locations.json`: cities found on companies' own websites, with the page they came from.
+- `connections.json`: investors, programs, and origins such as Tektronix or Intel. Each link needs an `evidence` URL.
+- `overrides.json` (optional): corrections keyed by company `id`.
+
+Run `python3 website/scripts/build_startup_index.py` from the repository root to rebuild, or add `--fetch` to refresh the snapshot first. Then run `python3 website/scripts/build_connections.py` for the Connections view. If a new city appears, rerun `website/scripts/build_region_map.py` (its docstring lists the downloads it needs).
+
+The "Add or correct a company" form saves to the same ForgeMarketing database as the Index survey, with `source` set to `first_city_foundry_directory`. Review submissions in The Index dashboard, then copy accepted ones into `additions.json` and rebuild. Nothing submitted is published automatically.
+
 ### GitHub Pages
 Optimized for seamless deployment and hosting on GitHub Pages.
 
