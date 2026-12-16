@@ -140,7 +140,20 @@ The generator writes both `producer/ledger/shows/foundry/feed.xml` and `docs/pro
 - `needs-review.json`: researched companies we couldn't confirm, with the reason. Not published; move one to `additions.json` once checked.
 - `locations.json`: cities found on companies' own websites, with the page they came from.
 - `connections.json`: investors, programs, and origins such as Tektronix or Intel. Each link needs an `evidence` URL.
-- `overrides.json` (optional): corrections keyed by company `id`.
+- `classifications.json`: what each active company offers (`product`, `local`, or `unclear`) and its founding year, with the page that states it.
+- `leads.json`: companies named by local investors and programs that we haven't researched yet. Not published.
+- `overrides.json` (optional): corrections keyed by company `id`. Add a `status_source` link when changing a status.
+
+Active companies get a label from those facts. The public wording is on the page under "How we label companies":
+
+| Label | Test |
+| --- | --- |
+| Startup | Independent, sells its own product or technology, founded within `STARTUP_YEARS` (10) |
+| Growth company | Same, but older |
+| Local business | `offer` is `local` |
+| Not yet classified | Anything else, including no sourced founding year |
+
+Labels depend on the current year, so rebuild each January.
 
 Run `python3 website/scripts/build_startup_index.py` from the repository root to rebuild, or add `--fetch` to refresh the snapshot first. Then run `python3 website/scripts/build_connections.py` for the Connections view. If a new city appears, rerun `website/scripts/build_region_map.py` (its docstring lists the downloads it needs).
 

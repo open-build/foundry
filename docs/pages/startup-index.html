@@ -61,7 +61,7 @@
                 <a href="#directory" class="btn-primary">Browse startups</a>
                 <a href="#submit" class="btn-ghost border-white/20 bg-white/10 text-white hover:bg-white hover:text-ink">Add or correct a company</a>
             </div>
-            <dl id="directory-stats" class="mt-10 grid max-w-3xl grid-cols-2 gap-6 sm:grid-cols-4"></dl>
+            <dl id="directory-stats" class="mt-10 grid max-w-5xl grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-6"></dl>
         </div>
     </section>
 
@@ -75,8 +75,9 @@
                     <button type="button" data-view="connections" aria-pressed="false">Connections</button>
                 </div>
             </div>
-            <form id="directory-filters" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5" role="search">
+            <form id="directory-filters" class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-6" role="search">
                 <label class="block sm:col-span-2"><span class="mb-2 block text-sm font-bold text-ink">Search</span><input class="form-input" name="q" type="search" autocomplete="off" placeholder="Name, city, or description"></label>
+                <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Type</span><select class="form-select" name="label" ><option value="">All types</option><option value="startup">Startup</option><option value="growth">Growth company</option><option value="local">Local business</option><option value="unclassified">Not yet classified</option></select></label>
                 <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Status</span><select class="form-select" name="status" ><option value="active">Active</option><option value="exited">Exited</option><option value="defunct">Closed</option><option value="">All</option></select></label>
                 <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Region</span><select class="form-select" name="region" ><option value="">All regions</option><option value="portland-metro">Portland metro</option><option value="willamette-valley">Willamette Valley</option><option value="central-oregon">Central Oregon</option><option value="southern-oregon">Southern Oregon</option><option value="oregon-coast">Oregon coast</option><option value="eastern-oregon-gorge">Eastern Oregon and the Gorge</option><option value="sw-washington">Southwest Washington</option><option value="washington">Elsewhere in Washington</option><option value="idaho">Idaho</option><option value="unknown">Region not recorded</option></select></label>
                 <label class="block "><span class="mb-2 block text-sm font-bold text-ink">Category</span><select class="form-select" name="category" ><option value="">All categories</option><option value="AI &amp; software">AI &amp; software</option><option value="Health &amp; bio">Health &amp; bio</option><option value="Climate &amp; energy">Climate &amp; energy</option><option value="Hardware &amp; semiconductors">Hardware &amp; semiconductors</option><option value="Food &amp; beverage">Food &amp; beverage</option><option value="Consumer products">Consumer products</option><option value="Fintech">Fintech</option><option value="Education &amp; community">Education &amp; community</option><option value="Other">Other</option><option value="unknown">Category not recorded</option></select></label>
@@ -112,7 +113,14 @@
                 </div>
             </div>
             <p class="mt-10 max-w-3xl text-sm leading-6 text-slatebrand">Most entries come from the community-kept <a class="foundry-page-link" href="https://github.com/portland-startups/docs/blob/master/startups.rst" target="_blank" rel="noopener">portland-startups list on GitHub</a>, which covers Portland, the rest of Oregon, and Southwest Washington. We add companies found through our own research, each with a link to its source. Region and category are only shown where we have recorded them.</p>
-            <p class="mt-4 max-w-3xl text-sm leading-6 text-slatebrand">We use "startup" broadly here. Imported companies are the GitHub list's picks, and they include some established firms and local businesses. Cities come from the companies' own websites or our sources.</p>
+            <h3 id="labels" class="font-display mt-10 text-xl font-bold text-ink">How we label companies</h3>
+            <dl class="mt-4 grid max-w-5xl gap-5 text-sm leading-6 text-slatebrand md:grid-cols-2">
+                <div><dt class="font-bold text-ink">Startup</dt><dd>Independent, founded in the last 10 years, and built around its own product or technology that can sell beyond local demand. Outside funding isn't required.</dd></div>
+                <div><dt class="font-bold text-ink">Growth company</dt><dd>Passes the same test but is more than 10 years old.</dd></div>
+                <div><dt class="font-bold text-ink">Local business</dt><dd>Shops, restaurants, agencies, media, nonprofits, and services that mostly grow by adding staff or locations.</dd></div>
+                <div><dt class="font-bold text-ink">Not yet classified</dt><dd>We haven't found enough evidence, most often a founding year. If that's your company, <a class="foundry-page-link" href="#submit">send us the details</a>.</dd></div>
+            </dl>
+            <p class="mt-6 max-w-3xl text-sm leading-6 text-slatebrand">Exited and closed companies aren't labeled by type. Labels are based on companies' own websites and public sources. Cities come from the companies' own websites or our sources.</p>
         </div>
     </section>
 

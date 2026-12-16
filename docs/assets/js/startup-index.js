@@ -3,6 +3,7 @@ document.addEventListener("DOMContentLoaded", function() {
   const API_URL = "https://market.firstcityfoundry.com/marketing/api/index-submissions";
   const PAGE_SIZE = 60;
   const STATUS_LABELS = { active: "Active", exited: "Exited", defunct: "Closed" };
+  const TYPE_LABELS = { startup: "Startup", growth: "Growth company", local: "Local business", unclassified: "Not yet classified" };
   const loadedAt = Date.now();
 
   const filters = document.getElementById("directory-filters");
@@ -48,7 +49,7 @@ document.addEventListener("DOMContentLoaded", function() {
     item.append(title);
 
     const place = company.city ? `${company.city}, ${company.state}` : regionLabels[company.region] || "";
-    const facts = [STATUS_LABELS[company.status], place, company.category, company.founded && `Founded ${company.founded}`];
+    const facts = [TYPE_LABELS[company.label] || STATUS_LABELS[company.status], place, company.category, company.founded && `Founded ${company.founded}`];
     item.append(el("p", "mt-1 text-xs font-semibold text-slatebrand", facts.filter(Boolean).join(" · ")));
     if (company.description) item.append(el("p", "mt-3 text-sm leading-6 text-slatebrand", company.description));
     if (company.note) {
@@ -74,12 +75,14 @@ document.addEventListener("DOMContentLoaded", function() {
   function applyFilters() {
     const query = filters.elements.q.value.trim().toLowerCase();
     const status = filters.elements.status.value;
+    const label = filters.elements.label.value;
     const region = filters.elements.region.value;
     const category = filters.elements.category.value;
     const fits = (value, wanted) => !wanted || (wanted === "unknown" ? !value : value === wanted);
 
     const candidates = companies.filter(company =>
       (!status || company.status === status) &&
+      (!label || company.label === label) &&
       (!query || company.searchText.includes(query))
     );
     matches = candidates.filter(company => fits(company.region, region) && fits(company.category, category));
@@ -101,8 +104,10 @@ document.addEventListener("DOMContentLoaded", function() {
 
   function showStats(data) {
     const stats = [
-      ["Companies", companies.length],
-      ["Active", data.counts.active],
+      ["Startups", data.labels.startup],
+      ["Growth companies", data.labels.growth],
+      ["Local businesses", data.labels.local],
+      ["Not yet classified", data.labels.unclassified],
       ["Exited", data.counts.exited],
       ["Closed", data.counts.defunct]
     ];

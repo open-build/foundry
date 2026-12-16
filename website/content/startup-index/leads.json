@@ -1,0 +1,943 @@
+[
+ {
+  "name": "4-Tell",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/4-tell"
+ },
+ {
+  "name": "A Cajun Life",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/a-cajun-life"
+ },
+ {
+  "name": "Abom",
+  "investor": "ONAMI",
+  "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+ },
+ {
+  "name": "Agaso",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/agaso"
+ },
+ {
+  "name": "AirBlaster",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/airblaster"
+ },
+ {
+  "name": "AirOmatix",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "https://www.airomatixinc.com/"
+ },
+ {
+  "name": "AkeLex",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/akelex"
+ },
+ {
+  "name": "Animosa",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/animosa"
+ },
+ {
+  "name": "AppWEAR",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/appwear"
+ },
+ {
+  "name": "AssetExchange",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/assetexchange"
+ },
+ {
+  "name": "Attensa",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/attensa"
+ },
+ {
+  "name": "Aunt Fannie's",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/aunt-fannies"
+ },
+ {
+  "name": "Betty Jo's Skincare",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/betty-jo-s-skincare"
+ },
+ {
+  "name": "BidRunners",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/bidrunners"
+ },
+ {
+  "name": "Big Wake",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/big-wake"
+ },
+ {
+  "name": "Bike Friday",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/bike-friday"
+ },
+ {
+  "name": "BikeTrak",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/biketrak"
+ },
+ {
+  "name": "Bird Seed",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/bird-seed"
+ },
+ {
+  "name": "Blue Dog Mead",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/blue-dog-mead"
+ },
+ {
+  "name": "Blurble",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/blurble"
+ },
+ {
+  "name": "brass media",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/brass-media",
+  "url": "http://brassmedia.com"
+ },
+ {
+  "name": "Brazi Bites",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/brazi-bites"
+ },
+ {
+  "name": "BT Biotech",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/bt-biotech"
+ },
+ {
+  "name": "BuddyUp",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/buddyup"
+ },
+ {
+  "name": "Bushel Box",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/bushel-box"
+ },
+ {
+  "name": "CANX LLC",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/"
+ },
+ {
+  "name": "Capsci Health",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/capsci-health"
+ },
+ {
+  "name": "Captis Biotechnology",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/"
+ },
+ {
+  "name": "CartHook",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/carthook"
+ },
+ {
+  "name": "Cast Fits",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/cast-fits"
+ },
+ {
+  "name": "Cedar Boat Works",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/cedar-boat-works"
+ },
+ {
+  "name": "Chapul Farms",
+  "investor": "ONAMI",
+  "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+ },
+ {
+  "name": "CharlieCurls",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/charliecurls"
+ },
+ {
+  "name": "Circumvent Pharmaceuticals",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "https://www.circumventpharmaceuticals.com/"
+ },
+ {
+  "name": "Clear Crossing Biosciences",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "https://clearcrossingbiosciences.com/"
+ },
+ {
+  "name": "Cognitopia",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/cognitopia"
+ },
+ {
+  "name": "Convertist",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/convertist"
+ },
+ {
+  "name": "Core To Coeur",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/core-to-coeur"
+ },
+ {
+  "name": "Covered360",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/covered360"
+ },
+ {
+  "name": "Cowbucker",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/cowbucker"
+ },
+ {
+  "name": "Cricket Flours",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/cricket-flours",
+  "url": "http://www.cricketflours.com/"
+ },
+ {
+  "name": "Crisproot",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/crisproot"
+ },
+ {
+  "name": "Date Night",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/date-night"
+ },
+ {
+  "name": "Dayhoff Labs",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "https://www.dayhofflabs.com/"
+ },
+ {
+  "name": "Dedicated Maps",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/dedicated-maps"
+ },
+ {
+  "name": "Diatomix",
+  "investor": "ONAMI",
+  "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+ },
+ {
+  "name": "Dinner At Your Door",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/dinner-at-your-door",
+  "url": "http://www.dinneratyourdoor.com/contact"
+ },
+ {
+  "name": "DirtLogic",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/dirtlogic"
+ },
+ {
+  "name": "DIY Bar",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/diy-bar"
+ },
+ {
+  "name": "Dr. McGrathâ's",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/dr-mcgratha-s"
+ },
+ {
+  "name": "Dune Sciences",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/dune-sciences"
+ },
+ {
+  "name": "Dye Candy",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/dye-candy"
+ },
+ {
+  "name": "DyscoverMe",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/dyscoverme"
+ },
+ {
+  "name": "e184 Repro",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "https://www.e184.com/"
+ },
+ {
+  "name": "EdCaliber",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/edcaliber"
+ },
+ {
+  "name": "Ella & Oak",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/ella-amp-oak"
+ },
+ {
+  "name": "Elsapel",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/elsapel"
+ },
+ {
+  "name": "Empower Bodycare",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/empower-bodycare"
+ },
+ {
+  "name": "EndoSound",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "http://www.endosound.com/"
+ },
+ {
+  "name": "EnterX Biosciences",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/"
+ },
+ {
+  "name": "eROI",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/eroi"
+ },
+ {
+  "name": "Fadigear",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/fadigear"
+ },
+ {
+  "name": "FatEarth",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/fatearth"
+ },
+ {
+  "name": "FIDO",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/fido"
+ },
+ {
+  "name": "Financial Genome",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/financial-genome"
+ },
+ {
+  "name": "Fire Brew",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/fire-brew"
+ },
+ {
+  "name": "Fit Kitchen Direct",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/fit-kitchen-direct",
+  "url": "http://www.fitkitchendirect.com/"
+ },
+ {
+  "name": "Flatrock",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/flatrock"
+ },
+ {
+  "name": "Flexiworld",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/flexiworld"
+ },
+ {
+  "name": "FraudRX",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/fraudrx"
+ },
+ {
+  "name": "Fungi For The People",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/fungi-for-the-people"
+ },
+ {
+  "name": "Gamma Diagnostics",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "http://www.gammadiagnostics.com/"
+ },
+ {
+  "name": "Gathrly",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/gathrly"
+ },
+ {
+  "name": "Gear FC",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/gear-fc"
+ },
+ {
+  "name": "Genki-Su",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/genki-su"
+ },
+ {
+  "name": "Glimmer Technology",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/glimmer-technology"
+ },
+ {
+  "name": "Good Company",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/good-company"
+ },
+ {
+  "name": "Goodbeing",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/goodbeing"
+ },
+ {
+  "name": "Goodprints",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/goodprints"
+ },
+ {
+  "name": "GreenRope",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/greenrope",
+  "url": "http://www.greenrope.com"
+ },
+ {
+  "name": "GrowlerFresh",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/growlerfresh"
+ },
+ {
+  "name": "Health Technology Innovations (HTI)",
+  "url": "https://hti.ai/",
+  "city": "Portland",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/"
+ },
+ {
+  "name": "Heritage Laboratories",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/heritage-laboratories"
+ },
+ {
+  "name": "Indow Windows",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/indow-windows"
+ },
+ {
+  "name": "Innovative Dental Technologies",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/innovative-dental-technologies"
+ },
+ {
+  "name": "Invana",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/invana"
+ },
+ {
+  "name": "Katie Brown LA",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/katie-brown-la"
+ },
+ {
+  "name": "Keen Healthcare",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/keen-healthcare",
+  "url": "http://keenmobility.com"
+ },
+ {
+  "name": "Keliomics",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "http://www.keliomics.com"
+ },
+ {
+  "name": "La Familia Beverage Group",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/la-familia-beverage-group"
+ },
+ {
+  "name": "Lantern Bioworks",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "http://www.LuminaProbiotic.com"
+ },
+ {
+  "name": "Life Butta",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/life-butta"
+ },
+ {
+  "name": "Light Dance",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/light-dance"
+ },
+ {
+  "name": "Liquid Wire",
+  "investor": "ONAMI",
+  "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+ },
+ {
+  "name": "Local Traffic",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/local-traffic"
+ },
+ {
+  "name": "Locl",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/locl"
+ },
+ {
+  "name": "Lolaâ's Fruit Shrubs",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/lolaa-s-fruit-shrubs"
+ },
+ {
+  "name": "Lucid Blend",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/lucid-blend"
+ },
+ {
+  "name": "Magnosys Labs",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/magnosys-labs"
+ },
+ {
+  "name": "Magwire",
+  "investor": "ONAMI",
+  "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+ },
+ {
+  "name": "Maka Brew",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/maka-brew"
+ },
+ {
+  "name": "Make It Hapin",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/make-it-hapin"
+ },
+ {
+  "name": "Mason-re",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/mason-re"
+ },
+ {
+  "name": "Matradee",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/matradee"
+ },
+ {
+  "name": "Metolius Hemp Company",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/metolius-hemp-company"
+ },
+ {
+  "name": "Mickelberry Gardens",
+  "url": "https://mickelberrygardens.com/",
+  "city": "Portland",
+  "investor": "Oregon Angel Food",
+  "evidence": "https://www.oen.org/2024-oregon-angel-food/"
+ },
+ {
+  "name": "Microflow CVO",
+  "investor": "ONAMI",
+  "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+ },
+ {
+  "name": "Midas Health",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/midas-health"
+ },
+ {
+  "name": "Million Monarch",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/million-monarch"
+ },
+ {
+  "name": "Minim",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/minim"
+ },
+ {
+  "name": "Miracle Query",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/miracle-query"
+ },
+ {
+  "name": "MxResearch",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/mxresearch"
+ },
+ {
+  "name": "NanoVox",
+  "investor": "ONAMI",
+  "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+ },
+ {
+  "name": "NemaMetrix",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/nemametrix"
+ },
+ {
+  "name": "NeuvaRx",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/"
+ },
+ {
+  "name": "Nuoli Health",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/"
+ },
+ {
+  "name": "OmnEcoil",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "http://omnecoil.com/"
+ },
+ {
+  "name": "Oomph",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/oomph"
+ },
+ {
+  "name": "Oreganik",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/oreganik"
+ },
+ {
+  "name": "OryGyn Medical Devices",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/"
+ },
+ {
+  "name": "Pitch Dark Chocolate",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/pitch-dark-chocolate"
+ },
+ {
+  "name": "PITCHURSELF",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/pitchurself"
+ },
+ {
+  "name": "Pixio",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/pixio"
+ },
+ {
+  "name": "PocoPet",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/pocopet"
+ },
+ {
+  "name": "ProMedix",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "https://promedixinc.com/"
+ },
+ {
+  "name": "Puralytics",
+  "investor": "ONAMI",
+  "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+ },
+ {
+  "name": "RapidProtoCasting",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/rapidprotocasting",
+  "url": "http://rapidprotocasting.com/"
+ },
+ {
+  "name": "Real Live Food",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/real-live-food"
+ },
+ {
+  "name": "Red Duck Foods",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/red-duck-foods",
+  "url": "http://www.redduckfoods.com"
+ },
+ {
+  "name": "Rhapline",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/rhapline"
+ },
+ {
+  "name": "Riff Cold Brewed Coffee",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/riff-cold-brewed-coffee"
+ },
+ {
+  "name": "Road Noise",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/road-noise"
+ },
+ {
+  "name": "ROAM Fitness",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/roam-fitness"
+ },
+ {
+  "name": "Ruby Receptionists",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/ruby-receptionists",
+  "url": "http://www.callruby.com"
+ },
+ {
+  "name": "Rugged Thread",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/rugged-thread"
+ },
+ {
+  "name": "Sameunderneath",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/sameunderneath"
+ },
+ {
+  "name": "Saucefly",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/saucefly",
+  "url": "https://www.saucefly.com/saucefly-retail/"
+ },
+ {
+  "name": "Scout Military Discounts",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/scout-military-discounts"
+ },
+ {
+  "name": "Sekse Fit",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/sekse-fit"
+ },
+ {
+  "name": "Shishkaboom",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/shishkaboom"
+ },
+ {
+  "name": "Shorethis",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/shorethis"
+ },
+ {
+  "name": "Shwood",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/shwood",
+  "url": "http://www.shwoodshop.com"
+ },
+ {
+  "name": "Sidebar",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/sidebar"
+ },
+ {
+  "name": "SIFTNET",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/siftnet"
+ },
+ {
+  "name": "Siloam Vision",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "https://www.siloamvision.com/"
+ },
+ {
+  "name": "Sirona Dx",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "http://www.sironadx.com/"
+ },
+ {
+  "name": "Sit Stay Share",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/sit-stay-share"
+ },
+ {
+  "name": "Sitecast",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/sitecast"
+ },
+ {
+  "name": "Society Nine",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/society-nine"
+ },
+ {
+  "name": "Sock It To Me",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/sock-it-to-me",
+  "url": "http://www.sockittome.com"
+ },
+ {
+  "name": "Sock Porter",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/sock-porter"
+ },
+ {
+  "name": "Sonivate Medical",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "http://sonivate.com/"
+ },
+ {
+  "name": "Southern Cross Spirits",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/southern-cross-spirits-24f662"
+ },
+ {
+  "name": "Sparks",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/spark"
+ },
+ {
+  "name": "SpeakShop",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/speakshop",
+  "url": "http://www.speakshop.com"
+ },
+ {
+  "name": "Sseko Designs",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/sseko-designs"
+ },
+ {
+  "name": "Stitcharama",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/stitcharama"
+ },
+ {
+  "name": "Subcellular Products",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "https://subcellularproducts.com"
+ },
+ {
+  "name": "Tali",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/tali"
+ },
+ {
+  "name": "Thaena",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "https://www.thaena.com/"
+ },
+ {
+  "name": "Thanks.org",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/thanks-org"
+ },
+ {
+  "name": "The Dyrt",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/the-dyrt"
+ },
+ {
+  "name": "The Presentation Company",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/the-presentation-company"
+ },
+ {
+  "name": "Thinking Tree Spirits",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/thinking-tree-spirits"
+ },
+ {
+  "name": "TiQlr",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/tiqlr"
+ },
+ {
+  "name": "Top Level Design",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/top-level-design",
+  "url": "http://www.tldesign.co"
+ },
+ {
+  "name": "Trail Supply Co.",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/trail-supply-co"
+ },
+ {
+  "name": "Tripgrid",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/tripgrid"
+ },
+ {
+  "name": "Upstar Nutrition",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/upstar-nutrition"
+ },
+ {
+  "name": "Vaginal Biome Science",
+  "investor": "OTRADI / Oregon Bioscience Incubator",
+  "evidence": "https://www.otradi.org/startups/",
+  "url": "https://www.vaginalbiomescience.com/"
+ },
+ {
+  "name": "Versation",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/versation",
+  "url": "http://www.versation.com"
+ },
+ {
+  "name": "VIA",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/via"
+ },
+ {
+  "name": "Vino Voyage",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/vino-voyage"
+ },
+ {
+  "name": "VisionSite",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/visionsite"
+ },
+ {
+  "name": "WelVu",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/welvu"
+ },
+ {
+  "name": "Wheelhouse",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/wheelhouse"
+ },
+ {
+  "name": "WhereNext",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/wherenext"
+ },
+ {
+  "name": "WIGL",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/wigl"
+ },
+ {
+  "name": "X-r.ai",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/x-r-ai"
+ },
+ {
+  "name": "Yecuris",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/yecuris"
+ },
+ {
+  "name": "Zuri Media",
+  "investor": "Starve Ups",
+  "evidence": "https://starveups.com/members/zuri-media"
+ }
+]

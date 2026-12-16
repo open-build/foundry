@@ -2,6 +2,7 @@
  "orgs": {
   "Portland Incubator Experiment (PIE)": {
    "kind": "investor",
+   "url": "https://www.piepdx.com",
    "city": "Portland"
   },
   "Tektronix": {
@@ -33,6 +34,83 @@
   },
   "Portland State University": {
    "kind": "origin"
+  },
+  "Oregon Venture Fund": {
+   "kind": "investor",
+   "url": "https://oregonventurefund.com",
+   "city": "Portland"
+  },
+  "Elevate Capital": {
+   "kind": "investor",
+   "url": "https://elevate.vc",
+   "city": "Portland"
+  },
+  "Portland Seed Fund": {
+   "kind": "investor",
+   "url": "https://portlandseedfund.com",
+   "city": "Portland"
+  },
+  "Rogue Women's Fund": {
+   "kind": "investor",
+   "url": "https://www.roguewmn.com"
+  },
+  "Cascade Seed Fund": {
+   "kind": "investor",
+   "url": "https://www.longwayvc.com",
+   "city": "Bend"
+  },
+  "Seven Peaks Ventures": {
+   "kind": "investor",
+   "url": "https://www.sevenpeaksventures.com",
+   "city": "Bend"
+  },
+  "Voyager Capital": {
+   "kind": "investor",
+   "url": "https://voyagercapital.com"
+  },
+  "VertueLab": {
+   "kind": "investor",
+   "url": "https://vertuelab.org",
+   "city": "Portland"
+  },
+  "TiE Oregon Angels": {
+   "kind": "investor",
+   "url": "https://www.tieoregon.org"
+  },
+  "Willamette Valley Capital": {
+   "kind": "investor",
+   "url": "https://willamette.vc"
+  },
+  "Starve Ups": {
+   "kind": "investor",
+   "url": "https://starveups.com"
+  },
+  "Upstart Labs": {
+   "kind": "investor",
+   "url": "https://upstartlabs.com",
+   "city": "Portland"
+  },
+  "Oregon Bioscience Incubator (OTRADI)": {
+   "kind": "investor",
+   "url": "https://www.otradi.org",
+   "city": "Portland"
+  },
+  "Bend Venture Conference": {
+   "kind": "investor",
+   "url": "https://bendvc.com",
+   "city": "Bend"
+  },
+  "Intel Capital": {
+   "kind": "investor",
+   "url": "https://www.intelcapital.com"
+  },
+  "Built Oregon": {
+   "kind": "investor",
+   "url": "https://builtoregon.com"
+  },
+  "ONAMI": {
+   "kind": "investor",
+   "url": "https://onami.us"
   }
  },
  "links": [
@@ -364,6 +442,2132 @@
    "type": "spinout",
    "evidence": "https://www.pdx.edu/research/university-venture-development-fund-awards",
    "founded": 2019
+  },
+  {
+   "company": "AI Strike",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Action Sprout",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "AheadComputing",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Bigleaf Networks",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Brandlive",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "ClearFlow",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Cloud Campaign",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Conveyor",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Customer.io",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Digs",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Distributional",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Eclypsium",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Fairly",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Gear Up Sports",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Honey Mama's",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Huckleberry",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Hydrolix",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Kivo",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Lumen Learning",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Lumencor",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Mueon",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "NLM Photonics",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Opal Labs",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Pacific Light Technologies",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Paydici",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Perfect Company",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Platformr",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Poached Jobs",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Rumpl",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Salt & Straw",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Tactic",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Thread",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "To The Source",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "TrovaTrip",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Upsight AI",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Veelo",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "WILDFANG",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Wayfinder",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Wicked Saints",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "thatDot",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/companies"
+  },
+  {
+   "company": "Rise Brewing Co",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/all-companies/consumer-products-services"
+  },
+  {
+   "company": "The Clymb",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/all-companies/consumer-products-services"
+  },
+  {
+   "company": "Rigado",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://oregonventurefund.com/all-companies/networks-and-internet-of-things"
+  },
+  {
+   "company": "Absci",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "Bright.md",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "ClearAccess",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "CrowdCompass",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "Elemental",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "Giftango",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "HUBB",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "Inpria",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "IOTAS",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "Jama Software",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "Little Bird",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "Second Porch",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "Streem",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "The WILD",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "Upsight Security",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "Sila",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "globesherpa.com",
+   "org": "Oregon Venture Fund",
+   "type": "invested",
+   "evidence": "https://en.wikipedia.org/wiki/Oregon_Venture_Fund"
+  },
+  {
+   "company": "A Kids Co",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "AppThwack",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "AscendArc",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Bigleaf Networks",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Biomotum",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Bold Reuse",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Brandlive",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Bright.md",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Caravel Bio",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Cloudability",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Community Energy Labs",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Crowd Supply",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "CrowdStreet",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Customer.io",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Daily Chela",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Digs",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Enduring Planet",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Finnegan the Dragon",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Gear Up Sports",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Geoloqi",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "HILOS",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "HUBB",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Handful",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Hemex Health",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Hydrolix",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "IOTAS",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Icon Savings Plan",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "InVivo Biosystems",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Lumen Learning",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Madorra",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "NurseGrid",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Onboard Dynamics",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Opal Labs",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Overwatch Imaging",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Panthalassa",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Photon Marine",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Poached Jobs",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Radious",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Range Revolution",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Reperio Health",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Savorease",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Sightbox",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "SkyPoint",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Solid Carbon",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "StrateSea",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Streem",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Sturdy",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "SurgiVance",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "SynPlexity",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Tellagence",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "The WILD",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Toolbelt",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Trace",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Transformative Optics",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "TrovaTrip",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Vizify",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "WILDFANG",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Wicked Saints",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Zembula",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "globesherpa.com",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "thatDot",
+   "org": "Portland Seed Fund",
+   "type": "invested",
+   "evidence": "https://portlandseedfund.com/portfolio"
+  },
+  {
+   "company": "Biomotum",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Birch Biosciences",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Brandlive",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Bumped",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Canopii",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Clean Haus",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Fairly",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Goumi",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "GrowthPlug",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Handful",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Hemex Health",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "HUBB",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "KitoTech Medical",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Madorra",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "medZERO",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Minnow",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Onboard Dynamics",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Osheru",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Overwatch Imaging",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Permeta",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Phosio Corporation",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Photon Marine",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "PortalSphere",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Public Market",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Rapta",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Responsive",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Rewire Neuro",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Rock Paper Coin",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Skip Technology",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "StrateSea",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "The WILD",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Toast Wear",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Toolbelt",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Trace Biosciences",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "TrovaTrip",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "WILDFANG",
+   "org": "Elevate Capital",
+   "type": "invested",
+   "evidence": "https://elevate.vc/portfolio/"
+  },
+  {
+   "company": "Agility Robotics",
+   "org": "Willamette Valley Capital",
+   "type": "invested",
+   "evidence": "https://willamette.vc/portfolio/"
+  },
+  {
+   "company": "Handful",
+   "org": "Willamette Valley Capital",
+   "type": "invested",
+   "evidence": "https://willamette.vc/portfolio/"
+  },
+  {
+   "company": "Hemex Health",
+   "org": "Willamette Valley Capital",
+   "type": "invested",
+   "evidence": "https://willamette.vc/portfolio/"
+  },
+  {
+   "company": "Onboard Dynamics",
+   "org": "Willamette Valley Capital",
+   "type": "invested",
+   "evidence": "https://willamette.vc/portfolio/"
+  },
+  {
+   "company": "Slumberkins",
+   "org": "Rogue Women's Fund",
+   "type": "invested",
+   "evidence": "https://www.roguewmn.com/"
+  },
+  {
+   "company": "To The Source",
+   "org": "Rogue Women's Fund",
+   "type": "invested",
+   "evidence": "https://www.roguewmn.com/"
+  },
+  {
+   "company": "Wicked Saints",
+   "org": "Rogue Women's Fund",
+   "type": "invested",
+   "evidence": "https://www.roguewmn.com/"
+  },
+  {
+   "company": "Customer.io",
+   "org": "Seven Peaks Ventures",
+   "type": "invested",
+   "evidence": "https://www.sevenpeaksventures.com/"
+  },
+  {
+   "company": "CrowdStreet",
+   "org": "Seven Peaks Ventures",
+   "type": "invested",
+   "evidence": "https://www.sevenpeaksventures.com/"
+  },
+  {
+   "company": "Opal Labs",
+   "org": "Seven Peaks Ventures",
+   "type": "invested",
+   "evidence": "https://www.sevenpeaksventures.com/"
+  },
+  {
+   "company": "Cozy",
+   "org": "Seven Peaks Ventures",
+   "type": "invested",
+   "evidence": "https://bendbulletin.com/2018/09/14/bend-based-venture-fund-to-invest-28-million"
+  },
+  {
+   "company": "Bright.md",
+   "org": "Seven Peaks Ventures",
+   "type": "invested",
+   "evidence": "https://bendbulletin.com/2018/09/14/bend-based-venture-fund-to-invest-28-million"
+  },
+  {
+   "company": "DeepSurface",
+   "org": "Cascade Seed Fund",
+   "type": "invested",
+   "year": 2020,
+   "evidence": "https://siliconflorist.com/2021/01/08/cascade-seed-fund-reveals-12-investments-in-2020/"
+  },
+  {
+   "company": "Sizzle",
+   "org": "Cascade Seed Fund",
+   "type": "invested",
+   "year": 2020,
+   "evidence": "https://siliconflorist.com/2021/01/08/cascade-seed-fund-reveals-12-investments-in-2020/"
+  },
+  {
+   "company": "Toolbelt",
+   "org": "Cascade Seed Fund",
+   "type": "invested",
+   "year": 2020,
+   "evidence": "https://siliconflorist.com/2021/01/08/cascade-seed-fund-reveals-12-investments-in-2020/"
+  },
+  {
+   "company": "Zipcan",
+   "org": "Cascade Seed Fund",
+   "type": "invested",
+   "year": 2020,
+   "evidence": "https://siliconflorist.com/2021/01/08/cascade-seed-fund-reveals-12-investments-in-2020/"
+  },
+  {
+   "company": "A Kids Co",
+   "org": "Cascade Seed Fund",
+   "type": "invested",
+   "year": 2020,
+   "evidence": "https://siliconflorist.com/2021/01/08/cascade-seed-fund-reveals-12-investments-in-2020/"
+  },
+  {
+   "company": "Candid Retail",
+   "org": "Cascade Seed Fund",
+   "type": "invested",
+   "year": 2020,
+   "evidence": "https://siliconflorist.com/2021/01/08/cascade-seed-fund-reveals-12-investments-in-2020/"
+  },
+  {
+   "company": "Topbox",
+   "org": "Cascade Seed Fund",
+   "type": "invested",
+   "evidence": "https://siliconflorist.com/2021/01/08/cascade-seed-fund-reveals-12-investments-in-2020/"
+  },
+  {
+   "company": "Act-On Software",
+   "org": "Voyager Capital",
+   "type": "invested",
+   "evidence": "https://voyagercapital.com/investment-portfolio"
+  },
+  {
+   "company": "Elemental",
+   "org": "Voyager Capital",
+   "type": "invested",
+   "evidence": "https://voyagercapital.com/investment-portfolio"
+  },
+  {
+   "company": "Geoloqi",
+   "org": "Voyager Capital",
+   "type": "invested",
+   "evidence": "https://voyagercapital.com/investment-portfolio"
+  },
+  {
+   "company": "Lytics",
+   "org": "Voyager Capital",
+   "type": "invested",
+   "evidence": "https://voyagercapital.com/investment-portfolio"
+  },
+  {
+   "company": "Rapta",
+   "org": "Voyager Capital",
+   "type": "invested",
+   "evidence": "https://voyagercapital.com/investment-portfolio"
+  },
+  {
+   "company": "SheerId",
+   "org": "Voyager Capital",
+   "type": "invested",
+   "evidence": "https://voyagercapital.com/investment-portfolio"
+  },
+  {
+   "company": "Skyward",
+   "org": "Voyager Capital",
+   "type": "invested",
+   "evidence": "https://voyagercapital.com/investment-portfolio"
+  },
+  {
+   "company": "Stitch",
+   "org": "Voyager Capital",
+   "type": "invested",
+   "evidence": "https://voyagercapital.com/investment-portfolio"
+  },
+  {
+   "company": "Sturdy",
+   "org": "Voyager Capital",
+   "type": "invested",
+   "evidence": "https://voyagercapital.com/investment-portfolio"
+  },
+  {
+   "company": "Paxton AI",
+   "org": "Voyager Capital",
+   "type": "invested",
+   "evidence": "https://voyagercapital.com/investment-portfolio"
+  },
+  {
+   "company": "Community Energy Labs",
+   "org": "VertueLab",
+   "type": "invested",
+   "evidence": "https://vertuelab.org/climate-impact-fund"
+  },
+  {
+   "company": "Canopii",
+   "org": "VertueLab",
+   "type": "invested",
+   "evidence": "https://vertuelab.org/climate-impact-fund"
+  },
+  {
+   "company": "Photon Marine",
+   "org": "VertueLab",
+   "type": "invested",
+   "evidence": "https://vertuelab.org/2024-annual-impact-report"
+  },
+  {
+   "company": "Aquagga",
+   "org": "VertueLab",
+   "type": "accelerated",
+   "year": 2024,
+   "evidence": "https://vertuelab.org/climate-impact-fund"
+  },
+  {
+   "company": "HUBB",
+   "org": "TiE Oregon Angels",
+   "type": "invested",
+   "evidence": "https://www.tieoregon.org/investment-portfolio"
+  },
+  {
+   "company": "MobileRQ",
+   "org": "TiE Oregon Angels",
+   "type": "invested",
+   "evidence": "https://www.tieoregon.org/investment-portfolio"
+  },
+  {
+   "company": "Sez Us",
+   "org": "TiE Oregon Angels",
+   "type": "invested",
+   "evidence": "https://www.tieoregon.org/investment-portfolio"
+  },
+  {
+   "company": "SheerId",
+   "org": "TiE Oregon Angels",
+   "type": "invested",
+   "evidence": "https://www.tieoregon.org/investment-portfolio"
+  },
+  {
+   "company": "TrovaTrip",
+   "org": "TiE Oregon Angels",
+   "type": "invested",
+   "evidence": "https://www.tieoregon.org/investment-portfolio"
+  },
+  {
+   "company": "KitoTech Medical",
+   "org": "TiE Oregon Angels",
+   "type": "invested",
+   "evidence": "https://www.tieoregon.org/investment-portfolio"
+  },
+  {
+   "company": "GeoPalz",
+   "org": "TiE Oregon Angels",
+   "type": "invested",
+   "evidence": "https://www.tieoregon.org/investment-portfolio"
+  },
+  {
+   "company": "Biomotum",
+   "org": "TiE Oregon Angels",
+   "type": "invested",
+   "evidence": "https://www.tieoregon.org/programs/oregon-tie-angels"
+  },
+  {
+   "company": "Orchestrate",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "year": 2013,
+   "evidence": "https://www.wweek.com/portland/blog-30471-portland-incubator-experiment-announces-its-2013-class.html"
+  },
+  {
+   "company": "Splash",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "year": 2013,
+   "evidence": "https://www.wweek.com/portland/blog-30471-portland-incubator-experiment-announces-its-2013-class.html"
+  },
+  {
+   "company": "Smart Mocha",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "year": 2013,
+   "evidence": "https://www.wweek.com/portland/blog-30471-portland-incubator-experiment-announces-its-2013-class.html"
+  },
+  {
+   "company": "Switchboard",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "year": 2013,
+   "evidence": "https://www.wweek.com/portland/blog-30471-portland-incubator-experiment-announces-its-2013-class.html"
+  },
+  {
+   "company": "FXserve",
+   "org": "Portland Incubator Experiment (PIE)",
+   "type": "accelerated",
+   "year": 2013,
+   "evidence": "https://www.wweek.com/portland/blog-30471-portland-incubator-experiment-announces-its-2013-class.html"
+  },
+  {
+   "company": "Celly",
+   "org": "Upstart Labs",
+   "type": "accelerated",
+   "evidence": "https://upstartlabs.com"
+  },
+  {
+   "company": "chirpify",
+   "org": "Upstart Labs",
+   "type": "accelerated",
+   "evidence": "https://upstartlabs.com"
+  },
+  {
+   "company": "Measureful",
+   "org": "Upstart Labs",
+   "type": "accelerated",
+   "evidence": "https://upstartlabs.com"
+  },
+  {
+   "company": "menuish",
+   "org": "Upstart Labs",
+   "type": "accelerated",
+   "evidence": "https://upstartlabs.com"
+  },
+  {
+   "company": "MoPix",
+   "org": "Upstart Labs",
+   "type": "accelerated",
+   "evidence": "https://upstartlabs.com"
+  },
+  {
+   "company": "pivotplanet",
+   "org": "Upstart Labs",
+   "type": "accelerated",
+   "evidence": "https://upstartlabs.com"
+  },
+  {
+   "company": "taplister",
+   "org": "Upstart Labs",
+   "type": "accelerated",
+   "evidence": "https://upstartlabs.com"
+  },
+  {
+   "company": "Ebb Health",
+   "org": "Oregon Bioscience Incubator (OTRADI)",
+   "type": "accelerated",
+   "evidence": "https://www.otradi.org/startups/"
+  },
+  {
+   "company": "Hemex Health",
+   "org": "Oregon Bioscience Incubator (OTRADI)",
+   "type": "accelerated",
+   "evidence": "https://www.otradi.org/startups/"
+  },
+  {
+   "company": "Immunocombinex",
+   "org": "Oregon Bioscience Incubator (OTRADI)",
+   "type": "accelerated",
+   "evidence": "https://www.otradi.org/startups/"
+  },
+  {
+   "company": "Madorra",
+   "org": "Oregon Bioscience Incubator (OTRADI)",
+   "type": "accelerated",
+   "evidence": "https://www.otradi.org/startups/"
+  },
+  {
+   "company": "SurgiVance",
+   "org": "Oregon Bioscience Incubator (OTRADI)",
+   "type": "accelerated",
+   "evidence": "https://www.otradi.org/startups/"
+  },
+  {
+   "company": "Agility Robotics",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "Amorphyx",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "AscendArc",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "Canopii",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "Defunkify",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "Inpria",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "MAV Unlimited",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "Nano3D Systems",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "Phosio Corporation",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "SupraSensor Technologies",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "Transformative Optics",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "ZAPS Technologies",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio/advanced-materials-semiconductors-optics-and-water"
+  },
+  {
+   "company": "Trace Biosciences",
+   "org": "ONAMI",
+   "type": "invested",
+   "evidence": "https://onami.us/portfolio"
+  },
+  {
+   "company": "Airship",
+   "org": "Intel Capital",
+   "type": "invested",
+   "evidence": "https://www.intelcapital.com/portfolio/"
+  },
+  {
+   "company": "Eclypsium",
+   "org": "Intel Capital",
+   "type": "invested",
+   "evidence": "https://www.intelcapital.com/portfolio/"
+  },
+  {
+   "company": "Mueon",
+   "org": "Intel Capital",
+   "type": "invested",
+   "evidence": "https://www.intelcapital.com/portfolio/"
+  },
+  {
+   "company": "Creole Me Up",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Cultured Kindness",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Dappled Tonic",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Deadstock Coffee",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Dtocs",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Flourish Spices and African Food",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Garliki",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Good Wolf",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Heck Brewing",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Hibisbloom",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Holm Made Toffee",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Honey Mama's",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Iliana Maura",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Ka Chai & Coffee",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Manny's Choice",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Maté Party",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Mister OK's Essentials",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Portland Bee Balm",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Range Revolution",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Revant Optics",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Rumpl",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Salsas del Barrio",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Scratch Treats",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Sibeiho",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "TREW",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Tanglewood Beverage Company",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "The Barreled Bee",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Trailhead Coffee Roasters",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Vuetastic Jerky",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "We Must Mustard",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "Woolybubs",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "beLoved Health",
+   "org": "Built Oregon",
+   "type": "accelerated",
+   "evidence": "https://builtoregon.com/built-directory"
+  },
+  {
+   "company": "VeriBuy",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2026,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Osheru",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2026,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Penderia Technologies",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2026,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Caravel Bio",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2026,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Clean Haus",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2026,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Permeta",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2026,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Toast Wear",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2025,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "SokoLife",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2025,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Rapta",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2025,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Photon Marine",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2025,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Bold Reuse",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2025,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Prophetic Software",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2024,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Toolbelt",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2023,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Finnegan the Dragon",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2023,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Minnow",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2022,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Daily Chela",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2022,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Range Revolution",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2022,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "DeepSurface",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2021,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Radious",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2021,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "PetHub",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2020,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Biomotum",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2020,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "OcoChem",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2018,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Handful",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2017,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "HUBB",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2016,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Hemex Health",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2016,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Perfect Company",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2015,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Poached Jobs",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "year": 2014,
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Elemental",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "Jama Software",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "ClearFlow",
+   "org": "Bend Venture Conference",
+   "type": "award",
+   "evidence": "https://bendvc.com/past-winners"
+  },
+  {
+   "company": "AboutUs",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2010,
+   "evidence": "https://starveups.com/members/aboutus"
+  },
+  {
+   "company": "Agilyx",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2005,
+   "evidence": "https://starveups.com/members/agilyx"
+  },
+  {
+   "company": "Appointlet",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2016,
+   "evidence": "https://starveups.com/members/appointlet"
+  },
+  {
+   "company": "Arcimoto",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2010,
+   "evidence": "https://starveups.com/members/arcimoto"
+  },
+  {
+   "company": "Athletepath",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2010,
+   "evidence": "https://starveups.com/members/athletepath"
+  },
+  {
+   "company": "AudioName",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2012,
+   "evidence": "https://starveups.com/members/audioname"
+  },
+  {
+   "company": "Black Tonic",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2009,
+   "evidence": "https://starveups.com/members/black-tonic"
+  },
+  {
+   "company": "Blanket Booster",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2012,
+   "evidence": "https://starveups.com/members/blanketbooster"
+  },
+  {
+   "company": "Candid Retail",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2018,
+   "evidence": "https://starveups.com/members/candid-retail"
+  },
+  {
+   "company": "Chinook Book",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2001,
+   "evidence": "https://starveups.com/members/chinookbook"
+  },
+  {
+   "company": "Cocacao",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2019,
+   "evidence": "https://starveups.com/members/cocacao"
+  },
+  {
+   "company": "CoolerEmail",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2000,
+   "evidence": "https://starveups.com/members/cooleremail"
+  },
+  {
+   "company": "db clay",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2007,
+   "evidence": "https://starveups.com/members/db-clay"
+  },
+  {
+   "company": "Dwellingo",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2019,
+   "evidence": "https://starveups.com/members/dwellingo"
+  },
+  {
+   "company": "Ecozoom",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2012,
+   "evidence": "https://starveups.com/members/ecozoom"
+  },
+  {
+   "company": "GadgetTrak",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2008,
+   "evidence": "https://starveups.com/members/gadget-trak"
+  },
+  {
+   "company": "Gruntworks",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2013,
+   "evidence": "https://starveups.com/members/gruntworks"
+  },
+  {
+   "company": "Hallspot",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2014,
+   "evidence": "https://starveups.com/members/hallspot"
+  },
+  {
+   "company": "Handful",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2018,
+   "evidence": "https://starveups.com/members/handful"
+  },
+  {
+   "company": "Jive",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2005,
+   "evidence": "https://starveups.com/members/jive"
+  },
+  {
+   "company": "JourneyGym",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2009,
+   "evidence": "https://starveups.com/members/journey-gym"
+  },
+  {
+   "company": "Looptworks",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2010,
+   "evidence": "https://starveups.com/members/looptworks"
+  },
+  {
+   "company": "Madorra",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2018,
+   "evidence": "https://starveups.com/members/madorra"
+  },
+  {
+   "company": "Manage My Co-op",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2014,
+   "evidence": "https://starveups.com/members/managemycoop-bushel-box"
+  },
+  {
+   "company": "Opal Labs",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2013,
+   "evidence": "https://starveups.com/members/opal"
+  },
+  {
+   "company": "Pagatim",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2014,
+   "evidence": "https://starveups.com/members/pagatim"
+  },
+  {
+   "company": "Paydici",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2008,
+   "evidence": "https://starveups.com/members/paydici"
+  },
+  {
+   "company": "Portland Bee Balm",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2013,
+   "evidence": "https://starveups.com/members/portland-bee-balm"
+  },
+  {
+   "company": "Roaster Tools",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2017,
+   "evidence": "https://starveups.com/members/roaster-tools"
+  },
+  {
+   "company": "Rumblefish",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2000,
+   "evidence": "https://starveups.com/members/rumblefish"
+  },
+  {
+   "company": "Second Porch",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2010,
+   "evidence": "https://starveups.com/members/second-porch"
+  },
+  {
+   "company": "SendSmart",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2019,
+   "evidence": "https://starveups.com/members/send-smart"
+  },
+  {
+   "company": "Sensi Graves Bikinis",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2017,
+   "evidence": "https://starveups.com/members/sensi-graves-bikinis"
+  },
+  {
+   "company": "Shurky Jurky",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2013,
+   "evidence": "https://starveups.com/members/shurky-jurky"
+  },
+  {
+   "company": "Sightbox",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2016,
+   "evidence": "https://starveups.com/members/sightbox"
+  },
+  {
+   "company": "Slumberkins",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2018,
+   "evidence": "https://starveups.com/members/slumberkins"
+  },
+  {
+   "company": "Sohr Performance",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2018,
+   "evidence": "https://starveups.com/members/sohr-performance"
+  },
+  {
+   "company": "SpaceView",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2013,
+   "evidence": "https://starveups.com/members/spaceview"
+  },
+  {
+   "company": "StatDragon",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2015,
+   "evidence": "https://starveups.com/members/statdragon-themedragon"
+  },
+  {
+   "company": "Supportland",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2010,
+   "evidence": "https://starveups.com/members/supportland"
+  },
+  {
+   "company": "SupraSensor Technologies",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2014,
+   "evidence": "https://starveups.com/members/suprasensor"
+  },
+  {
+   "company": "SweetSpot",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2010,
+   "evidence": "https://starveups.com/members/sweet-spot-diabetes"
+  },
+  {
+   "company": "FUNDA",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2015,
+   "evidence": "https://starveups.com/members/funda"
+  },
+  {
+   "company": "TrovaTrip",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2019,
+   "evidence": "https://starveups.com/members/trovatrip"
+  },
+  {
+   "company": "Vizify",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2012,
+   "evidence": "https://starveups.com/members/vizify"
+  },
+  {
+   "company": "WedBrilliant",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2016,
+   "evidence": "https://starveups.com/members/wedbrilliant"
+  },
+  {
+   "company": "wired.MD",
+   "org": "Starve Ups",
+   "type": "accelerated",
+   "year": 2000,
+   "evidence": "https://starveups.com/members/wired-md"
   }
  ]
 }

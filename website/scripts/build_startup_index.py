@@ -5,6 +5,7 @@ Sources, in content/startup-index/:
   portland-startups.rst  snapshot of github.com/portland-startups/docs startups.rst
   additions.json         companies we researched or accepted from the form
   locations.json         cities found on companies' own websites, by company id
+  classifications.json   what each active company offers and when it was founded
   overrides.json         optional {company id: {field: value}} corrections
 
 Refresh the snapshot with --fetch. Additions that match a company already in
@@ -32,6 +33,7 @@ REPO_URL = "https://github.com/portland-startups/docs/blob/master/startups.rst"
 
 SECTIONS = {"Active": "active", "Exited": "exited", "Defunct": "defunct"}
 STATUSES = set(SECTIONS.values())
+STARTUP_YEARS = 10  # a company founded longer ago than this is a growth company
 REGIONS = {
     "portland-metro", "willamette-valley", "central-oregon", "southern-oregon",
     "oregon-coast", "eastern-oregon-gorge", "sw-washington", "washington", "idaho",
@@ -115,6 +117,24 @@ def check_addition(item: dict) -> None:
         raise SystemExit(f"additions.json: {label}: unknown status {item['status']}")
 
 
+def label(company: dict, facts: dict | None) -> str | None:
+    """Return the company's label, or None for exited and closed companies.
+
+    A label needs evidence. Without a sourced founding year we can't tell a
+    startup from a growth company, so the company stays unclassified.
+    """
+    if company["status"] != "active":
+        return None
+    if not facts or not facts.get("independent", True):
+        return "unclassified"
+    if facts["offer"] == "local":
+        return "local"
+    if facts["offer"] == "product" and company.get("founded"):
+        age = date.today().year - company["founded"]
+        return "startup" if age <= STARTUP_YEARS else "growth"
+    return "unclassified"
+
+
 def build() -> dict:
     companies = parse_rst(RST.read_text(encoding="utf-8"))
     by_name = {name_key(c["name"]): c for c in companies}
@@ -158,6 +178,20 @@ def build() -> dict:
                 raise SystemExit(f"overrides.json: no company with id {company_id}")
             by_id[company_id].update(changes)
 
+    facts_path = CONTENT / "classifications.json"
+    facts_by_id = json.loads(facts_path.read_text(encoding="utf-8")) if facts_path.exists() else {}
+    for company in companies:
+        facts = facts_by_id.get(company["id"])
+        if facts:
+            if facts.get("founded") and not company.get("founded"):
+                company["founded"] = facts["founded"]
+                company["founded_source"] = facts["founded_source"]
+            if facts.get("summary"):
+                company.setdefault("description", facts["summary"])
+        kind = label(company, facts)
+        if kind:
+            company["label"] = kind
+
     companies.sort(key=lambda c: name_key(c["name"]))
     return {
         "updated": date.today().isoformat(),
@@ -167,6 +201,7 @@ def build() -> dict:
             "submission": {"name": "Submitted to the Index"},
         },
         "counts": dict(Counter(c["status"] for c in companies)),
+        "labels": dict(Counter(c["label"] for c in companies if c.get("label"))),
         "companies": companies,
     }
 
@@ -186,7 +221,7 @@ def main() -> None:
     rows = ",\n".join(json.dumps(c, ensure_ascii=False, separators=(",", ":")) for c in data.pop("companies"))
     head = json.dumps(data, ensure_ascii=False)[:-1]
     OUTPUT.write_text(f'{head}, "companies": [\n{rows}\n]}}\n', encoding="utf-8")
-    print(f"{OUTPUT}: {data['counts']}")
+    print(f"{OUTPUT}: {data['counts']} {data['labels']}")
 
 
 if __name__ == "__main__":

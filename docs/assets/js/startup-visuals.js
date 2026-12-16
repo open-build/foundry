@@ -133,7 +133,9 @@ document.addEventListener("DOMContentLoaded", function() {
       .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 
     // Labels must avoid every circle, so reserve those areas before placing any text.
-    const radiusOf = city => Math.max(4, Math.sqrt(city.count) * 3) * unit;
+    // Circles shrink on small screens so Portland doesn't hide its neighbors.
+    const growth = 3 * Math.min(1, Math.max(0.5, mapSvg.clientWidth / 650));
+    const radiusOf = city => Math.max(4, Math.sqrt(city.count) * growth) * unit;
     const placed = cities.map(city => {
       const [x, y] = geography.cities[city.name];
       const radius = radiusOf(city);
@@ -219,7 +221,7 @@ document.addEventListener("DOMContentLoaded", function() {
   const netSvg = document.getElementById("connection-map");
   const netDetail = document.getElementById("connection-detail");
   const kindBar = document.getElementById("connection-kinds");
-  const NET = { width: 900, height: 720 };
+  const NET = { width: 900, height: 720, font: 13 };
   let graph = null;
   let kind = "";
   let selected = null;
@@ -270,11 +272,19 @@ document.addEventListener("DOMContentLoaded", function() {
       nodes.forEach(node => {
         const length = Math.hypot(node.dx, node.dy) || 1;
         const move = Math.min(length, limit) / length;
-        const edge = node.radius + 8;
-        node.x = Math.min(NET.width - edge, Math.max(edge, node.x + node.dx * move));
-        node.y = Math.min(NET.height - edge - 12, Math.max(edge, node.y + node.dy * move));
+        node.x += node.dx * move;
+        node.y += node.dy * move;
       });
     }
+    // Scale the settled layout to fill the frame; clamping would pile nodes on its edges.
+    const margin = 34;
+    [["x", NET.width], ["y", NET.height]].forEach(([axis, size]) => {
+      const low = Math.min(...nodes.map(node => node[axis]));
+      const high = Math.max(...nodes.map(node => node[axis]));
+      nodes.forEach(node => {
+        node[axis] = margin + (node[axis] - low) / (high - low || 1) * (size - margin * 2);
+      });
+    });
   }
 
   function select(node) {
@@ -284,6 +294,9 @@ document.addEventListener("DOMContentLoaded", function() {
   }
 
   function drawNetwork() {
+    // A phone gets a tall, narrow drawing so the names stay readable.
+    const narrow = netSvg.clientWidth < 600;
+    Object.assign(NET, narrow ? { width: 420, height: 700, font: 14 } : { width: 900, height: 720, font: 13 });
     const links = graph.links.filter(link => !kind || link.org.kind === kind);
     const nodes = new Map();
     links.forEach(link => {
@@ -300,7 +313,7 @@ document.addEventListener("DOMContentLoaded", function() {
     const shown = Array.from(nodes.values()).filter(node => node.org ? node.count > 1 || kind === "acquirer" : true);
     const orgs = new Set(shown.filter(node => node.org).map(node => node.item));
     const visible = shown.filter(node => node.org || Array.from(node.near).some(org => orgs.has(org)));
-    visible.forEach(node => { node.radius = node.org ? 7 + Math.sqrt(node.count) * 3.2 : 4; });
+    visible.forEach(node => { node.radius = node.org ? 6 + Math.sqrt(node.count) * (narrow ? 1.8 : 2.8) : narrow ? 3 : 4; });
     visible.sort((a, b) => Number(b.org) - Number(a.org) || b.count - a.count || a.item.name.localeCompare(b.item.name));
     const drawn = new Set(visible.map(node => node.item));
     const edges = links.filter(link => drawn.has(link.org)).map(link => ({ a: nodes.get(link.org), b: nodes.get(link.company) }));
@@ -322,11 +335,18 @@ document.addEventListener("DOMContentLoaded", function() {
       svg("title", {}, group).textContent = node.item.name;
       activate(group, node.org ? `${node.item.name}, ${plural(node.count, "company", "companies")}` : node.item.name, () => select(node.item));
     });
+    // Biggest organizations are labeled first; a name that would overlap one is
+    // left to the tooltip and the list, and appears when its circle is selected.
+    const placed = [];
     visible.filter(node => node.org).forEach(node => {
-      const half = node.item.name.length * 3.9;
+      const half = node.item.name.length * NET.font * 0.3;
       const x = Math.min(NET.width - half, Math.max(half, node.x));
-      node.label = svg("text", { x, y: node.y + node.radius + 14, "text-anchor": "middle", "font-size": 13, "stroke-width": 4 }, netSvg);
+      const y = node.y + node.radius + NET.font + 1;
+      const box = { x0: x - half, x1: x + half, y0: y - NET.font, y1: y + 4 };
+      node.label = svg("text", { x, y, "text-anchor": "middle", "font-size": NET.font, "stroke-width": 4 }, netSvg);
       node.label.textContent = node.item.name;
+      node.crowded = placed.some(other => box.x0 < other.x1 && box.x1 > other.x0 && box.y0 < other.y1 && box.y1 > other.y0);
+      if (!node.crowded) placed.push(box);
     });
     graph.drawn = { visible, edges };
     if (selected && !nodes.has(selected)) selected = null;
@@ -342,7 +362,10 @@ document.addEventListener("DOMContentLoaded", function() {
       const dim = present && !keep(node);
       node.group.classList.toggle("is-dim", dim);
       node.group.classList.toggle("is-selected", node.item === selected);
-      if (node.label) node.label.classList.toggle("is-dim", dim);
+      if (node.label) {
+        node.label.classList.toggle("is-dim", dim);
+        node.label.style.display = node.crowded && !(present && keep(node)) ? "none" : "";
+      }
     });
     edges.forEach(edge => {
       edge.node.classList.toggle("is-dim", present && edge.a.item !== selected && edge.b.item !== selected);
@@ -422,6 +445,7 @@ document.addEventListener("DOMContentLoaded", function() {
       if (geography) drawMap();
       else load("../data/region-map.json").then(data => { geography = data; drawMap(); }).catch(loadFailed(mapDetail));
     }
+    if (event.detail === "connections" && graph) drawNetwork();
     if (event.detail === "connections" && !graph) {
       load("../data/connections.json").then(data => {
         graph = {
@@ -431,5 +455,18 @@ document.addEventListener("DOMContentLoaded", function() {
         drawNetwork();
       }).catch(loadFailed(netDetail));
     }
+  });
+
+  // Redraw when the available width changes, such as when a phone is rotated.
+  let resizeTimer;
+  let lastWidth = window.innerWidth;
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      if (window.innerWidth === lastWidth) return;
+      lastWidth = window.innerWidth;
+      if (geography && mapSvg.clientWidth) drawMap();
+      if (graph && netSvg.clientWidth) drawNetwork();
+    }, 200);
   });
 });

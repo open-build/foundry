@@ -1,0 +1,50 @@
+{
+ "anitian": {
+  "status": "exited",
+  "note": "acquired by Arkenstone Defense",
+  "status_source": "https://www.anitian.com"
+ },
+ "dust-moto": {
+  "status": "exited",
+  "note": "acquired by LiveWire, 2026",
+  "status_source": "https://investor.livewire.com/news-events-1/news/news-details/2026/LiveWire-Group-Inc--Acquires-Dust-Moto/default.aspx"
+ },
+ "graze": {
+  "status": "exited",
+  "note": "acquired by Flipboard, 2026",
+  "status_source": "https://techcrunch.com/2026/08/26/flipboard-acquires-graze-the-feed-builder-working-to-monetize-the-open-social-web/"
+ },
+ "growthplug": {
+  "status": "exited",
+  "note": "acquired by PracticeTek, 2022",
+  "status_source": "https://www.businesswire.com/news/home/20220922005760/en/PracticeTek-Acquires-GrowthPlug-to-Help-Healthcare-Practices-Modernize"
+ },
+ "upsight-ai": {
+  "status": "exited",
+  "note": "acquired by Arctic Wolf, 2025",
+  "status_source": "https://arcticwolf.com/resources/press-releases/arctic-wolf-invests-to-advance-aurora-endpoint-security-with-ai-powered-ransomware-prevention-and-rollback-capabilities/"
+ },
+ "pee-world-vr": {
+  "url": ""
+ },
+ "chicktech": {
+  "status": "defunct",
+  "status_source": "https://www.chicktech.org/"
+ },
+ "kimera": {
+  "status": "defunct",
+  "status_source": "https://kimera.ai/"
+ },
+ "august-and-wonder": {
+  "status": "defunct",
+  "status_source": "https://augustwonder.com"
+ },
+ "way-of-being": {
+  "status": "defunct",
+  "status_source": "https://wayofbeing.co"
+ },
+ "prestavi": {
+  "status": "defunct",
+  "status_source": "https://prestavi.com/"
+ }
+}
