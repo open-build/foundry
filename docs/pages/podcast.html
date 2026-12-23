@@ -73,7 +73,7 @@
             <div>
                 <span class="foundry-page-badge">Podcast</span>
                 <h1 class="font-display mt-5 max-w-3xl text-4xl font-bold leading-[1.05] sm:text-5xl lg:text-6xl">The FirstCityFoundry Podcast.</h1>
-                <p class="mt-6 max-w-2xl text-lg leading-8 text-white/80">Conversations with founders, operators, and teams about the systems, decisions, and changes behind better-run organizations. Episode 3 is streaming now.</p>
+                <p class="mt-6 max-w-2xl text-lg leading-8 text-white/80">Conversations with founders, operators, and teams about the systems, decisions, and changes behind better-run organizations. <span id="hero-latest-text">The latest episode is streaming now.</span></p>
                 <div class="mt-8 flex flex-col gap-3 sm:flex-row">
                     <a href="#episodes" class="btn-primary">Watch the latest episode</a>
                     <a href="events.html" class="btn-ghost border-white/20 bg-white/10 text-white hover:bg-white hover:text-ink">Explore events</a>
@@ -86,14 +86,14 @@
                     </div>
                     <div>
                         <div class="eyebrow mb-2">Now streaming</div>
-                        <h2 class="font-display text-2xl font-bold">Episode 3</h2>
+                        <h2 id="hero-latest-heading" class="font-display text-2xl font-bold">Latest episode</h2>
                         <p class="mt-3 text-sm leading-6 text-slatebrand">In-depth conversations with founders, operators, and builders — streaming now on Cloudflare Stream.</p>
                     </div>
                 </div>
                 <div class="mt-6 grid grid-cols-2 gap-4">
                     <div class="rounded-foundry bg-coral-500 px-4 py-3 text-center text-white">
                         <div class="text-xs font-bold uppercase">Ep.</div>
-                        <div class="font-display text-3xl font-bold">03</div>
+                        <div id="hero-latest-number" class="font-display text-3xl font-bold">&ndash;</div>
                     </div>
                     <div class="rounded-foundry border border-ink/10 p-4">
                         <div class="font-display text-2xl font-bold">Live</div>
@@ -120,7 +120,7 @@
                     </div>
                     <div class="mt-6 rounded-foundry border border-coral-500/20 bg-coral-50 p-4">
                         <div class="text-xs font-bold uppercase tracking-[0.14em] text-coral-600">Latest release status</div>
-                        <p id="release-status-text" class="mt-2 text-sm leading-6 text-slatebrand">Episode 3 is streaming now via Cloudflare Stream. Earlier episodes are available below.</p>
+                        <p id="release-status-text" class="mt-2 text-sm leading-6 text-slatebrand">The latest episode is streaming now. Earlier episodes are available below.</p>
                     </div>
                 </div>
                 <div>
@@ -158,7 +158,7 @@
                         <div id="episode-loading" class="foundry-page-card p-6 text-slatebrand">Loading episodes...</div>
                         <div id="episode-fallback" class="foundry-page-card hidden p-6">
                             <h4 class="font-display text-xl font-bold text-ink">Latest release available now</h4>
-                            <p class="mt-2 text-sm leading-6 text-slatebrand">Episode 3 is streaming now on Cloudflare Stream. Earlier episodes are also available below.</p>
+                            <p class="mt-2 text-sm leading-6 text-slatebrand">The latest episode is streaming now. Earlier episodes are also available below.</p>
                         </div>
                     </div>
                     <div class="mt-8 flex flex-wrap gap-3">
@@ -422,7 +422,8 @@
 
     if (title && episode.title) title.textContent = episode.title;
     if (meta) meta.textContent = 'Episode ' + (episode.epNum || '') + (episode.pubDate ? ' — published ' + episode.pubDate : '');
-    if (desc && episode.description) desc.textContent = episode.description;
+    // Clear it when an episode has none, so another episode's text never stays.
+    if (desc) desc.textContent = episode.description || '';
 
     if (badges) {
       var badgeHtml = isCloudflare
@@ -589,7 +590,22 @@
   activatePlatform('platform-rss', RSS_URL);
   activatePlatform('platform-spotify', SPOTIFY_EPISODE_URL);
 
+  // The page's headline text follows the newest release in the data file.
+  function showLatest(episode) {
+    if (!episode || !episode.epNum) return;
+    var number = String(episode.epNum);
+    function set(id, text) {
+      var el = document.getElementById(id);
+      if (el) el.textContent = text;
+    }
+    set('hero-latest-text', 'Episode ' + number + ' is streaming now.');
+    set('hero-latest-heading', 'Episode ' + number);
+    set('hero-latest-number', number.length < 2 ? '0' + number : number);
+    set('release-status-text', 'Episode ' + number + ' is streaming now. Earlier episodes are available below.');
+  }
+
   function start() {
+    showLatest(MANUAL_RELEASES[0]);
     // Check URL parameters for deep linked episode
     var urlParams = new URLSearchParams(window.location.search);
     var epParam = urlParams.get('ep');
