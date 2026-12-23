@@ -143,6 +143,27 @@
                 </div>
             </div>
         </section>
+        <script>
+        // Show the newest release from the episode data file.
+        fetch('data/podcast-episodes.json', { cache: 'no-cache' })
+          .then(function (resp) { return resp.json(); })
+          .then(function (data) {
+            var latest = (data.episodes || [])[0];
+            var frame = document.getElementById('latest-video');
+            if (!latest || !latest.embedUrl || !frame) return;
+            var section = frame.closest('section');
+            var number = String(latest.epNum).replace(/\D/g, '');
+            frame.src = latest.embedUrl;
+            frame.title = latest.title;
+            section.querySelector('h2').textContent = '🎥 FirstCityFoundry Podcast — Episode ' + number;
+            section.querySelectorAll('a[href]').forEach(function (link) {
+              link.href = link.getAttribute('href')
+                .replace(/Episode%202/g, 'Episode%20' + number)
+                .replace(/ep(%3D|=)2/g, 'ep$1' + number);
+            });
+          })
+          .catch(function () {});
+        </script>
         <!-- Navigation -->
     <nav class="bg-white shadow-sm sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

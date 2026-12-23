@@ -1,0 +1,42 @@
+{
+  "episodes": [
+    {
+      "epNum": "3",
+      "title": "FirstCityFoundry Podcast — Episode 3",
+      "pubDate": "November 26, 2026",
+      "description": "Episode 3 of the FirstCityFoundry Podcast is now streaming via Cloudflare Stream.",
+      "cloudflareId": "a2bc773ac1f0893193ec56df2b542140",
+      "embedUrl": "https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/a2bc773ac1f0893193ec56df2b542140/iframe?poster=https%3A%2F%2Fcustomer-oea4zxza4u5hx1zy.cloudflarestream.com%2Fa2bc773ac1f0893193ec56df2b542140%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600",
+      "watchUrl": "https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/a2bc773ac1f0893193ec56df2b542140/iframe?poster=https%3A%2F%2Fcustomer-oea4zxza4u5hx1zy.cloudflarestream.com%2Fa2bc773ac1f0893193ec56df2b542140%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600",
+      "thumbImg": "https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/a2bc773ac1f0893193ec56df2b542140/thumbnails/thumbnail.jpg?time=&height=600",
+      "platformLabel": "Cloudflare Stream",
+      "isPrimaryStream": true
+    },
+    {
+      "epNum": "2",
+      "title": "FirstCityFoundry Podcast — Episode 2",
+      "pubDate": "September 1, 2026",
+      "description": "Episode 2 of the FirstCityFoundry Podcast: In-depth conversations with founders, operators, and builders about visibility, margin, and independence, streamed in high definition via Cloudflare Stream.",
+      "cloudflareId": "eff9c2a22847104a41824c497478d146",
+      "embedUrl": "https://iframe.videodelivery.net/eff9c2a22847104a41824c497478d146",
+      "watchUrl": "https://iframe.videodelivery.net/eff9c2a22847104a41824c497478d146",
+      "listenUrl": "https://open.spotify.com/episode/69xZoXUbdAfyR29S9oKkul",
+      "thumbImg": "https://videodelivery.net/eff9c2a22847104a41824c497478d146/thumbnails/thumbnail.jpg",
+      "platformLabel": "Cloudflare Stream",
+      "isPrimaryStream": true
+    },
+    {
+      "epNum": "1",
+      "title": "StartupGrind PDX Relaunch: Integrating AI in Startup Operations",
+      "pubDate": "May 8, 2026",
+      "description": "In the first episode of the First City Foundry Podcast, we introduce the relaunch of StartupGrind Portland and explore how AI is changing the way startups operate, build, and scale. Rather than treating AI as hype, we look at how startup teams can use it to improve operations, reduce friction, and move faster.",
+      "youtubeId": "7nfI9XCQgUw",
+      "embedUrl": "https://www.youtube.com/embed/7nfI9XCQgUw",
+      "watchUrl": "https://www.youtube.com/watch?v=7nfI9XCQgUw",
+      "listenUrl": "https://open.spotify.com/episode/69xZoXUbdAfyR29S9oKkul",
+      "thumbImg": "https://i.ytimg.com/vi/7nfI9XCQgUw/hqdefault.jpg",
+      "platformLabel": "YouTube + Spotify",
+      "isPrimaryStream": false
+    }
+  ]
+}

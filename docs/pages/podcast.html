@@ -235,46 +235,9 @@
   var BLUESKY_ICON = '<svg class="h-3.5 w-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.81 9.498 7.823 4.308 4.557-5.073 1.082-6.498-2.83-7.078-.139-.016-.277-.034-.415-.056.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.479 0-.688-.139-1.86-.902-2.203-.659-.299-1.664-.621-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8z"/></svg>';
   var COPY_ICON = '<svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>';
 
-  var MANUAL_RELEASES = [
-    {
-      epNum: '3',
-      title: 'FirstCityFoundry Podcast — Episode 3',
-      pubDate: 'November 26, 2026',
-      description: 'Episode 3 of the FirstCityFoundry Podcast is now streaming via Cloudflare Stream.',
-      cloudflareId: CLOUDFLARE_EP3_ID,
-      embedUrl: CLOUDFLARE_EP3_EMBED_URL,
-      watchUrl: CLOUDFLARE_EP3_EMBED_URL,
-      thumbImg: 'https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/a2bc773ac1f0893193ec56df2b542140/thumbnails/thumbnail.jpg?time=&height=600',
-      platformLabel: 'Cloudflare Stream',
-      isPrimaryStream: true
-    },
-    {
-      epNum: '2',
-      title: 'FirstCityFoundry Podcast — Episode 2',
-      pubDate: 'September 1, 2026',
-      description: 'Episode 2 of the FirstCityFoundry Podcast: In-depth conversations with founders, operators, and builders about visibility, margin, and independence, streamed in high definition via Cloudflare Stream.',
-      cloudflareId: CLOUDFLARE_EP2_ID,
-      embedUrl: 'https://iframe.videodelivery.net/' + CLOUDFLARE_EP2_ID,
-      watchUrl: 'https://iframe.videodelivery.net/' + CLOUDFLARE_EP2_ID,
-      listenUrl: SPOTIFY_EPISODE_URL,
-      thumbImg: 'https://videodelivery.net/' + CLOUDFLARE_EP2_ID + '/thumbnails/thumbnail.jpg',
-      platformLabel: 'Cloudflare Stream',
-      isPrimaryStream: true
-    },
-    {
-      epNum: '1',
-      title: 'StartupGrind PDX Relaunch: Integrating AI in Startup Operations',
-      pubDate: 'May 8, 2026',
-      description: 'In the first episode of the First City Foundry Podcast, we introduce the relaunch of StartupGrind Portland and explore how AI is changing the way startups operate, build, and scale. Rather than treating AI as hype, we look at how startup teams can use it to improve operations, reduce friction, and move faster.',
-      youtubeId: YOUTUBE_DEFAULT_ID,
-      embedUrl: 'https://www.youtube.com/embed/' + YOUTUBE_DEFAULT_ID,
-      watchUrl: 'https://www.youtube.com/watch?v=' + YOUTUBE_DEFAULT_ID,
-      listenUrl: SPOTIFY_EPISODE_URL,
-      thumbImg: 'https://i.ytimg.com/vi/' + YOUTUBE_DEFAULT_ID + '/hqdefault.jpg',
-      platformLabel: 'YouTube + Spotify',
-      isPrimaryStream: false
-    }
-  ];
+  var EPISODES_URL = '../data/podcast-episodes.json';
+  // Filled from the data file. PodForge adds new releases there.
+  var MANUAL_RELEASES = [];
 
   function esc(str) {
     return String(str || '')
@@ -493,18 +456,7 @@
 
   function updateLatestVideo(video) {
     if (!video || !video.videoId) return;
-    var ep1 = MANUAL_RELEASES.find(function (e) { return e.epNum === '1'; });
-    if (ep1) {
-      if (video.title) ep1.title = video.title;
-      if (video.pubDate) ep1.pubDate = video.pubDate;
-      if (video.description) ep1.description = video.description;
-      ep1.youtubeId = video.videoId;
-      ep1.embedUrl = 'https://www.youtube.com/embed/' + video.videoId;
-      ep1.watchUrl = 'https://www.youtube.com/watch?v=' + video.videoId;
-      ep1.thumbImg = 'https://i.ytimg.com/vi/' + video.videoId + '/hqdefault.jpg';
-    }
     activatePlatform('platform-youtube', 'https://www.youtube.com/watch?v=' + video.videoId);
-    renderManualEpisodes();
   }
 
   function showCoverArt(channelImg) {
@@ -637,40 +589,58 @@
   activatePlatform('platform-rss', RSS_URL);
   activatePlatform('platform-spotify', SPOTIFY_EPISODE_URL);
 
-  // Check URL parameters for deep linked episode
-  var urlParams = new URLSearchParams(window.location.search);
-  var epParam = urlParams.get('ep');
-  var initialEpisode = MANUAL_RELEASES[0];
-  if (epParam) {
-    var found = MANUAL_RELEASES.find(function (e) { return String(e.epNum) === String(epParam); });
-    if (found) initialEpisode = found;
+  function start() {
+    // Check URL parameters for deep linked episode
+    var urlParams = new URLSearchParams(window.location.search);
+    var epParam = urlParams.get('ep');
+    var initialEpisode = MANUAL_RELEASES[0];
+    if (epParam) {
+      var found = MANUAL_RELEASES.find(function (e) { return String(e.epNum) === String(epParam); });
+      if (found) initialEpisode = found;
+    }
+
+    setPrimaryPlayer(initialEpisode);
+    renderManualEpisodes();
+
+    fetch(PROXY_URL + encodeURIComponent(YOUTUBE_FEED_URL))
+      .then(function (resp) {
+        if (!resp.ok) throw new Error('YouTube proxy HTTP ' + resp.status);
+        return resp.text();
+      })
+      .then(parseYouTubeFeed)
+      .catch(function () {});
+
+    fetch(RSS_URL, { mode: 'cors' })
+      .then(function (resp) {
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        return resp.text();
+      })
+      .then(parseFeed)
+      .catch(function () {
+        fetch(PROXY_URL + encodeURIComponent(RSS_URL))
+          .then(function (resp) {
+            if (!resp.ok) throw new Error('Proxy HTTP ' + resp.status);
+            return resp.text();
+          })
+          .then(parseFeed)
+          .catch(showFallback);
+      });
   }
 
-  setPrimaryPlayer(initialEpisode);
-  renderManualEpisodes();
-
-  fetch(PROXY_URL + encodeURIComponent(YOUTUBE_FEED_URL))
-    .then(function (resp) {
-      if (!resp.ok) throw new Error('YouTube proxy HTTP ' + resp.status);
-      return resp.text();
-    })
-    .then(parseYouTubeFeed)
-    .catch(function () {});
-
-  fetch(RSS_URL, { mode: 'cors' })
+  fetch(EPISODES_URL, { cache: 'no-cache' })
     .then(function (resp) {
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
-      return resp.text();
+      return resp.json();
     })
-    .then(parseFeed)
+    .then(function (data) {
+      MANUAL_RELEASES = data.episodes || [];
+      start();
+    })
     .catch(function () {
-      fetch(PROXY_URL + encodeURIComponent(RSS_URL))
-        .then(function (resp) {
-          if (!resp.ok) throw new Error('Proxy HTTP ' + resp.status);
-          return resp.text();
-        })
-        .then(parseFeed)
-        .catch(showFallback);
+      var loading = document.getElementById('episode-loading');
+      var fallback = document.getElementById('episode-fallback');
+      if (loading) loading.remove();
+      if (fallback) fallback.classList.remove('hidden');
     });
 }());
 </script>
