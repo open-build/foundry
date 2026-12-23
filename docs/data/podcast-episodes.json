@@ -1,6 +1,19 @@
 {
   "episodes": [
     {
+      "podforgeId": "fcbc991a8ed847b3a2e7ba4668c26b2b",
+      "epNum": "4",
+      "title": "Stone&Spark Portland Episode 5",
+      "pubDate": "December 23, 2026",
+      "description": "",
+      "cloudflareId": "3885e6333266f488a4614c269463acd8",
+      "embedUrl": "https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/3885e6333266f488a4614c269463acd8/iframe",
+      "watchUrl": "https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/3885e6333266f488a4614c269463acd8/watch",
+      "thumbImg": "https://customer-oea4zxza4u5hx1zy.cloudflarestream.com/3885e6333266f488a4614c269463acd8/thumbnails/thumbnail.jpg",
+      "platformLabel": "Cloudflare Stream",
+      "isPrimaryStream": true
+    },
+    {
       "epNum": "3",
       "title": "FirstCityFoundry Podcast — Episode 3",
       "pubDate": "November 26, 2026",
