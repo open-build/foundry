@@ -8,6 +8,12 @@
     <language>en-us</language>
     <lastBuildDate>Tue, 29 Dec 2026 17:54:15 +0000</lastBuildDate>
     <itunes:author>FirstCity Foundry</itunes:author>
+    <itunes:owner>
+      <itunes:name>FirstCity Foundry</itunes:name>
+      <itunes:email>greg@buildly.io</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Business" />
+    <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://i.scdn.co/image/ab67656300005f1f63196efacda8aad5fc7191e9" />
     <item>
       <title>Stone&amp;Spark Portland Episode 4</title>
